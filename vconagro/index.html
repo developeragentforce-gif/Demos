@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VCONAGRO — Vijay Agro Industries, Solapur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f172a; --ink-2:#475569; --paper:#f1f5f9; --card:#fff;
+  --navy:#13306b; --navy-2:#1e478f; --red:#dc2626; --sky:#0ea5e9; --line:#cbd5e1;
+  --sans:'Barlow',system-ui,-apple-system,sans-serif;
+  --disp:'Barlow Condensed',Impact,sans-serif;
+  --dev:'Noto Sans Devanagari','Nirmala UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6}
+body.mr{font-family:var(--dev),var(--sans)}
+body.mr h1,body.mr h2,body.mr h3,body.mr .num{font-family:var(--dev),var(--disp)}
+.wrap{width:min(1160px,93vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;font-weight:700;text-transform:uppercase;letter-spacing:.005em}
+body.mr h1,body.mr h2,body.mr h3{text-transform:none;line-height:1.25}
+h2{font-size:clamp(1.9rem,4vw,3rem)}
+.eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+body.mr .eyebrow{letter-spacing:.03em;text-transform:none}
+.lede{font-size:1.04rem;color:var(--ink-2);max-width:64ch}
+section{padding:clamp(3rem,6.5vw,5rem) 0}
+.demo{background:#0f172a;color:#fbbf24;font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600}
+
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--navy)}
+.bar{display:flex;align-items:center;gap:1.3rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.logo .mark{font-family:var(--disp);font-size:1.5rem;color:var(--navy);line-height:1}
+.logo .mark em{font-style:normal;color:var(--red)}
+.logo small{display:block;font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);font-weight:600}
+body.mr .logo small{letter-spacing:.02em;text-transform:none}
+nav{margin-left:auto;display:flex;gap:1.2rem}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.88rem;font-weight:600}
+nav a:hover{color:var(--navy)}
+.lang{display:flex;border:1px solid var(--line);overflow:hidden}
+.lang button{border:0;background:#fff;padding:.32rem .68rem;font:700 .76rem var(--sans);color:var(--ink-2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--red);color:#fff;padding:.72rem 1.3rem;text-decoration:none;font-weight:700;font-size:.9rem;border:0;cursor:pointer;transition:.18s;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem}
+body.mr .btn{text-transform:none;letter-spacing:0}
+.btn:hover{background:#b91c1c}
+.btn.wa{background:#1f8a4c}.btn.wa:hover{background:#176b3a}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn.navy{background:var(--navy)}.btn.navy:hover{background:var(--navy-2)}
+
+.hero{background:linear-gradient(115deg,#0b1f45 0%,#13306b 55%,#1b3f85 100%);color:#e2e8f0;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 2px,transparent 2px 46px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2.8rem,6vw,4.6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);color:#fff;max-width:14ch}
+.hero h1 em{font-style:normal;color:#60a5fa}
+.hero .lede{color:#b6c7e3;margin-top:1rem}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem}
+.specbox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);padding:1.4rem}
+.specbox h3{color:#fff;font-size:1.1rem;margin-bottom:.9rem}
+.sl{display:flex;justify-content:space-between;padding:.48rem 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.88rem}
+.sl:last-child{border:0}
+.sl b{color:#fff;font-weight:600}
+.sl span{color:#9fb6d9}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy);border-top:1px solid rgba(255,255,255,.15)}
+.kpi{padding:1.1rem 1.2rem;border-right:1px solid rgba(255,255,255,.15)}
+.kpi:last-child{border:0}
+.kpi b{display:block;font-family:var(--disp);font-size:1.75rem;color:#fff;line-height:1}
+.kpi span{font-size:.75rem;color:#9fb6d9}
+
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--navy);padding:1.4rem;transition:.18s}
+.card:hover{border-left-color:var(--red);box-shadow:0 10px 26px -20px rgba(15,23,42,.5)}
+.card h3{font-size:1.3rem;margin-bottom:.3rem}
+.card p{font-size:.9rem;color:var(--ink-2)}
+.sizes{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+.sz{background:#e2e8f0;color:var(--navy);font-weight:700;font-size:.78rem;padding:.22rem .55rem;border-radius:3px}
+table{width:100%;border-collapse:collapse;font-size:.89rem;background:#fff;margin-top:1.4rem}
+th{background:var(--navy);color:#fff;text-align:left;padding:.62rem .7rem;font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+body.mr th{letter-spacing:0;text-transform:none}
+td{padding:.58rem .7rem;border-bottom:1px solid var(--line)}
+tbody tr:nth-child(even){background:#f8fafc}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.note{font-size:.79rem;color:#64748b;margin-top:.7rem}
+
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.vidcard{background:var(--ink);color:#cbd5e1;padding:1.6rem;display:grid;gap:.8rem}
+.vidcard h3{color:#fff;font-size:1.3rem}
+.play{width:54px;height:54px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:1.1rem}
+
+#dealer{background:var(--navy);color:#cfe0f7}
+#dealer h2{color:#fff}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2rem}
+.dcard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);padding:1.3rem}
+.dcard h3{color:#fff;font-size:1.15rem;margin-bottom:.3rem}
+.dcard p{font-size:.88rem}
+
+#contact .cbox{background:#fff;border:1px solid var(--line);padding:1.5rem}
+.person{display:flex;justify-content:space-between;align-items:center;padding:.72rem 0;border-bottom:1px solid var(--line);gap:1rem}
+.person:last-of-type{border:0}
+.person b{display:block;font-size:.95rem}
+.person span{font-size:.78rem;color:var(--ink-2)}
+.person a{color:var(--red);font-weight:700;text-decoration:none;white-space:nowrap;font-size:.92rem}
+form{display:grid;gap:.8rem}
+label{font-size:.79rem;font-weight:700;color:var(--ink-2);display:block;margin-bottom:.25rem;text-transform:uppercase;letter-spacing:.05em}
+body.mr label{text-transform:none;letter-spacing:0}
+input,select,textarea{width:100%;padding:.68rem .8rem;border:1px solid var(--line);font:inherit;font-size:.91rem;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);outline-offset:1px;border-color:transparent}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.msg{display:none;background:#dbeafe;border:1px solid var(--navy);color:var(--navy);padding:.7rem;font-size:.87rem;margin-top:.5rem}
+
+footer{background:var(--ink);color:#94a3b8;padding:2.4rem 0;font-size:.85rem}
+footer a{color:#cbd5e1;text-decoration:none}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;margin-bottom:.6rem;font-family:var(--sans)}
+body.mr footer h4{letter-spacing:0;text-transform:none}
+footer ul{list-style:none;display:grid;gap:.36rem}
+.fbot{border-top:1px solid #1e293b;padding-top:1.2rem;font-size:.77rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:60;background:#1f8a4c;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.26);text-decoration:none}
+@media(max-width:900px){.hero-grid,.split,.g3,.g2,.dgrid,.fgrid{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}nav{display:none}.f2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo" data-en="Design proposal prepared by Dhanraj — not a live website" data-mr="धनराज यांनी तयार केलेला डिझाइन प्रस्ताव — ही प्रत्यक्ष वेबसाइट नाही">Design proposal prepared by Dhanraj — not a live website</div>
+
+<header><div class="wrap bar">
+  <a class="logo" href="#top">
+    <span><span class="mark">V<em>CON</em>AGRO</span><small data-en="Vijay Agro Industries · Solapur" data-mr="विजय अ‍ॅग्रो इंडस्ट्रीज · सोलापूर">Vijay Agro Industries · Solapur</small></span>
+  </a>
+  <nav>
+    <a href="#products" data-en="Products" data-mr="उत्पादने">Products</a>
+    <a href="#rates" data-en="Sizes &amp; rates" data-mr="आकार व दर">Sizes &amp; rates</a>
+    <a href="#why" data-en="Why VconAgro" data-mr="व्हीकॉनअ‍ॅग्रो का">Why VconAgro</a>
+    <a href="#dealer" data-en="Dealers" data-mr="वितरक">Dealers</a>
+    <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="bEN" aria-pressed="true" onclick="setLang('en')">EN</button>
+    <button id="bMR" aria-pressed="false" onclick="setLang('mr')">मराठी</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#60a5fa" data-en="Manufacturer · Chincholi MIDC, Solapur" data-mr="उत्पादक · चिंचोली एमआयडीसी, सोलापूर">Manufacturer · Chincholi MIDC, Solapur</p>
+        <h1 data-en="Rain pipe that sprays even, season after season." data-mr="दर हंगामात सारखा फवारा देणारा रेन पाइप.">Rain pipe that sprays even, season after season.</h1>
+        <p class="lede" data-en="Laser-punched rain pipe, subline, flat inline and fittings — extruded at our own Chincholi MIDC plant from virgin LDPE with UV stabiliser. Sold direct to farmers and through dealers across Maharashtra." data-mr="लेझर पंच रेन पाइप, सबलाइन, फ्लॅट इनलाइन व फिटिंग्ज — आमच्याच चिंचोली एमआयडीसी प्रकल्पात व्हर्जिन एलडीपीई व यूव्ही स्टॅबिलायझरपासून तयार. शेतकऱ्यांना थेट व महाराष्ट्रभर वितरकांमार्फत विक्री.">Laser-punched rain pipe, subline, flat inline and fittings — extruded at our own Chincholi MIDC plant from virgin LDPE with UV stabiliser. Sold direct to farmers and through dealers across Maharashtra.</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:+918793552525" data-en="Call 87935 52525" data-mr="कॉल करा ८७९३५ ५२५२५">Call 87935 52525</a>
+          <a class="btn wa" href="https://wa.me/918793552525?text=Hello%20Vijay%20Agro%2C%20please%20send%20VCONAGRO%20rate%20list" target="_blank" rel="noopener" data-en="Rate list on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर दरपत्रक">Rate list on WhatsApp</a>
+          <a class="btn ghost" href="#products" data-en="See products" data-mr="उत्पादने पहा">See products</a>
+        </div>
+      </div>
+      <div class="specbox">
+        <h3 data-en="Standard rain pipe specification" data-mr="मानक रेन पाइप तपशील">Standard rain pipe specification</h3>
+        <div class="sl"><span data-en="Material" data-mr="साहित्य">Material</span><b>LDPE, virgin</b></div>
+        <div class="sl"><span data-en="Hole forming" data-mr="छिद्र पद्धत">Hole forming</span><b data-en="Laser punched" data-mr="लेझर पंच">Laser punched</b></div>
+        <div class="sl"><span data-en="Wall thickness" data-mr="जाडी">Wall thickness</span><b>300 micron</b></div>
+        <div class="sl"><span data-en="Working pressure" data-mr="कार्यकारी दाब">Working pressure</span><b>1.5 kg/cm²</b></div>
+        <div class="sl"><span data-en="Roll length" data-mr="रोल लांबी">Roll length</span><b>100 m</b></div>
+        <div class="sl"><span data-en="Spray reach" data-mr="फवारा अंतर">Spray reach</span><b data-en="Up to 10 ft both sides" data-mr="दोन्ही बाजूंना १० फुटांपर्यंत">Up to 10 ft both sides</b></div>
+        <div class="sl"><span data-en="UV stabiliser" data-mr="यूव्ही स्टॅबिलायझर">UV stabiliser</span><b data-en="Yes" data-mr="होय">Yes</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div class="kpis">
+    <div class="kpi"><b>2020</b><span data-en="Manufacturing since" data-mr="उत्पादन सुरू">Manufacturing since</span></div>
+    <div class="kpi"><b>4</b><span data-en="Product lines" data-mr="उत्पादन श्रेणी">Product lines</span></div>
+    <div class="kpi"><b>1,790</b><span data-en="YouTube subscribers" data-mr="यूट्यूब सदस्य">YouTube subscribers</span></div>
+    <div class="kpi"><b>5.0★</b><span data-en="Google rating" data-mr="गूगल रेटिंग">Google rating</span></div>
+  </div></div>
+</section>
+
+<section id="products"><div class="wrap">
+  <p class="eyebrow" data-en="Product range" data-mr="उत्पादन श्रेणी">Product range</p>
+  <h2 data-en="Four lines, one factory" data-mr="चार श्रेणी, एकच कारखाना">Four lines, one factory</h2>
+  <p class="lede" data-en="Everything below is extruded, punched and packed at Plot A-210, Chincholi MIDC. Nothing is bought in and relabelled." data-mr="खालील सर्व वस्तू प्लॉट ए-२१०, चिंचोली एमआयडीसी येथे तयार, पंच व पॅक केल्या जातात. बाहेरून घेऊन लेबल बदललेले काहीही नाही.">Everything below is extruded, punched and packed at Plot A-210, Chincholi MIDC. Nothing is bought in and relabelled.</p>
+
+  <div class="grid g2" style="margin-top:2rem">
+    <div class="card">
+      <h3 data-en="Rain pipe / spray pipe" data-mr="रेन पाइप / स्प्रे पाइप">Rain pipe / spray pipe</h3>
+      <p data-en="Laser-punched holes in a zig-zag pattern give an even spray on both sides. A low-pressure alternative to sprinklers for close-spaced crops — onion, groundnut, leafy vegetables, fodder." data-mr="झिगझॅग पद्धतीने लेझर पंच केलेली छिद्रे दोन्ही बाजूंना एकसमान फवारा देतात. कांदा, भुईमूग, पालेभाज्या, चारा अशा दाट पिकांसाठी स्प्रिंकलरला कमी दाबाचा पर्याय.">Laser-punched holes in a zig-zag pattern give an even spray on both sides. A low-pressure alternative to sprinklers for close-spaced crops — onion, groundnut, leafy vegetables, fodder.</p>
+      <div class="sizes"><span class="sz">20 mm</span><span class="sz">32 mm</span><span class="sz">40 mm</span><span class="sz">75 mm</span></div>
+    </div>
+    <div class="card">
+      <h3 data-en="Subline pipe" data-mr="सबलाइन पाइप">Subline pipe</h3>
+      <p data-en="Flexible sub-main that carries water from the main line to each lateral. Lays flat, rolls up at the end of the season and takes the same cocks and joiners." data-mr="मुख्य लाइनमधून प्रत्येक लॅटरलपर्यंत पाणी नेणारी लवचिक सब-मेन. सपाट बसते, हंगामाअखेर गुंडाळता येते आणि त्याच कॉक व जॉइनरना बसते.">Flexible sub-main that carries water from the main line to each lateral. Lays flat, rolls up at the end of the season and takes the same cocks and joiners.</p>
+      <div class="sizes"><span class="sz">40 mm</span><span class="sz">75 mm</span><span class="sz">90 mm</span></div>
+    </div>
+    <div class="card">
+      <h3 data-en="Inline &amp; flat inline drip" data-mr="इनलाइन व फ्लॅट इनलाइन ड्रिप">Inline &amp; flat inline drip</h3>
+      <p data-en="Drippers built into the wall at fixed spacing, for row crops that need water at the root rather than over the leaf — sugarcane, cotton, banana, vegetables." data-mr="ठरावीक अंतरावर भिंतीतच बसवलेले ड्रिपर — ऊस, कापूस, केळी, भाजीपाला अशा पानावर नव्हे तर मुळाशी पाणी लागणाऱ्या पिकांसाठी.">Drippers built into the wall at fixed spacing, for row crops that need water at the root rather than over the leaf — sugarcane, cotton, banana, vegetables.</p>
+      <div class="sizes"><span class="sz">12 mm</span><span class="sz">16 mm</span><span class="sz" data-en="Custom spacing" data-mr="मागणीनुसार अंतर">Custom spacing</span></div>
+    </div>
+    <div class="card">
+      <h3 data-en="Fittings &amp; accessories" data-mr="फिटिंग्ज व अ‍ॅक्सेसरीज">Fittings &amp; accessories</h3>
+      <p data-en="Take-ups, joiners, end caps and cocks in matching sizes, plus mulching paper. One supplier for the whole layout means nothing is left half-fitted." data-mr="जुळत्या आकारातील टेकअप, जॉइनर, एंडकॅप व कॉक, तसेच मल्चिंग पेपर. संपूर्ण मांडणीसाठी एकच पुरवठादार म्हणजे काहीही अर्धवट राहत नाही.">Take-ups, joiners, end caps and cocks in matching sizes, plus mulching paper. One supplier for the whole layout means nothing is left half-fitted.</p>
+      <div class="sizes"><span class="sz">32 mm</span><span class="sz">40 mm</span><span class="sz">63 mm</span><span class="sz" data-en="Mulching paper" data-mr="मल्चिंग पेपर">Mulching paper</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="rates" class="band"><div class="wrap">
+  <p class="eyebrow" data-en="Sizes &amp; indicative rates" data-mr="आकार व अंदाजित दर">Sizes &amp; indicative rates</p>
+  <h2 data-en="Know the price before you call" data-mr="फोन करण्यापूर्वीच दर जाणून घ्या">Know the price before you call</h2>
+  <p class="lede" data-en="Published so a dealer in another district can compare without waiting for a callback. Rates are ex-factory Solapur and move with raw material." data-mr="दुसऱ्या जिल्ह्यातील वितरकाला परत फोनची वाट न पाहता तुलना करता यावी म्हणून प्रसिद्ध. दर सोलापूर कारखान्यातील असून कच्च्या मालानुसार बदलतात.">Published so a dealer in another district can compare without waiting for a callback. Rates are ex-factory Solapur and move with raw material.</p>
+  <table>
+    <thead><tr>
+      <th data-en="Product" data-mr="उत्पादन">Product</th>
+      <th data-en="Size" data-mr="आकार">Size</th>
+      <th data-en="Length" data-mr="लांबी">Length</th>
+      <th data-en="Thickness" data-mr="जाडी">Thickness</th>
+      <th data-en="Rate" data-mr="दर">Rate</th>
+    </tr></thead>
+    <tbody>
+      <tr><td data-en="VCONAGRO rain pipe" data-mr="व्हीकॉनअ‍ॅग्रो रेन पाइप">VCONAGRO rain pipe</td><td>40 mm</td><td>100 m</td><td>300 micron</td><td>₹400</td></tr>
+      <tr><td data-en="Rain pipe" data-mr="रेन पाइप">Rain pipe</td><td>32 mm</td><td>100 m</td><td>300 micron</td><td data-en="On request" data-mr="विनंतीनुसार">On request</td></tr>
+      <tr><td data-en="Rain pipe" data-mr="रेन पाइप">Rain pipe</td><td>20 mm</td><td>200 m</td><td>300 micron</td><td data-en="On request" data-mr="विनंतीनुसार">On request</td></tr>
+      <tr><td data-en="Flat inline lateral" data-mr="फ्लॅट इनलाइन लॅटरल">Flat inline lateral</td><td>12 mm</td><td>25 m</td><td>—</td><td>₹1,200</td></tr>
+      <tr><td data-en="Subline pipe" data-mr="सबलाइन पाइप">Subline pipe</td><td>40 / 75 / 90 mm</td><td data-en="As required" data-mr="गरजेनुसार">As required</td><td>—</td><td data-en="On request" data-mr="विनंतीनुसार">On request</td></tr>
+      <tr><td data-en="Cock, joiner, end cap" data-mr="कॉक, जॉइनर, एंडकॅप">Cock, joiner, end cap</td><td>32 / 40 / 63 mm</td><td>—</td><td>—</td><td data-en="On request" data-mr="विनंतीनुसार">On request</td></tr>
+    </tbody>
+  </table>
+  <p class="note" data-en="Indicative only. Freight, taxes and dealer discount are separate. Confirm the current rate before placing an order." data-mr="केवळ अंदाजित. वाहतूक, कर व वितरक सवलत वेगळी. ऑर्डर देण्यापूर्वी सध्याचा दर निश्चित करा.">Indicative only. Freight, taxes and dealer discount are separate. Confirm the current rate before placing an order.</p>
+</div></section>
+
+<section id="why"><div class="wrap split">
+  <div>
+    <p class="eyebrow" data-en="Why VconAgro" data-mr="व्हीकॉनअ‍ॅग्रो का">Why VconAgro</p>
+    <h2 data-en="Made here, fitted here, serviced here" data-mr="इथेच तयार, इथेच बसवले, इथेच सेवा">Made here, fitted here, serviced here</h2>
+    <p class="lede" style="margin-top:.6rem" data-en="We are a Solapur MIDC unit, not a trading house. The pipe is extruded on our line, the holes are punched by our laser, and if a roll goes wrong you speak to the person who made it. For farmers that means spares are an hour away, not a week." data-mr="आम्ही सोलापूर एमआयडीसीतील उत्पादन युनिट आहोत, व्यापारी पेढी नाही. पाइप आमच्या लाइनवर तयार होतो, छिद्रे आमच्या लेझरने पडतात, आणि रोलमध्ये काही बिघडले तर तो बनवणाऱ्या माणसाशीच तुम्ही बोलता. शेतकऱ्यांसाठी याचा अर्थ — सुटे भाग आठवड्याभरावर नव्हे, तासाभरावर.">We are a Solapur MIDC unit, not a trading house. The pipe is extruded on our line, the holes are punched by our laser, and if a roll goes wrong you speak to the person who made it. For farmers that means spares are an hour away, not a week.</p>
+    <div class="grid" style="gap:.8rem;margin-top:1.5rem">
+      <div class="card" style="padding:1rem 1.2rem"><h3 style="font-size:1.08rem" data-en="On the Pune highway" data-mr="पुणे महामार्गावर">On the Pune highway</h3><p data-en="Plot A-210, Chincholi MIDC at Pakani Phata — loading straight onto NH-65." data-mr="प्लॉट ए-२१०, चिंचोली एमआयडीसी, पाकणी फाटा — थेट एनएच-६५ वर लोडिंग.">Plot A-210, Chincholi MIDC at Pakani Phata — loading straight onto NH-65.</p></div>
+      <div class="card" style="padding:1rem 1.2rem"><h3 style="font-size:1.08rem" data-en="City counter too" data-mr="शहरातही काउंटर">City counter too</h3><p data-en="Murarji Peth office near Birajdar Hospital for small lots and fittings." data-mr="छोट्या प्रमाणासाठी व फिटिंग्जसाठी बिराजदार हॉस्पिटलजवळ मुरारजी पेठ कार्यालय.">Murarji Peth office near Birajdar Hospital for small lots and fittings.</p></div>
+      <div class="card" style="padding:1rem 1.2rem"><h3 style="font-size:1.08rem" data-en="Shown, not just described" data-mr="फक्त सांगितलेले नव्हे, दाखवलेले">Shown, not just described</h3><p data-en="Fitting demonstrations on our YouTube channel, in Marathi." data-mr="आमच्या यूट्यूब चॅनेलवर मराठीत फिटिंगचे प्रात्यक्षिक.">Fitting demonstrations on our YouTube channel, in Marathi.</p></div>
+    </div>
+  </div>
+  <div class="vidcard">
+    <div class="play">▶</div>
+    <h3 data-en="Watch before you fit" data-mr="बसवण्यापूर्वी पहा">Watch before you fit</h3>
+    <p style="font-size:.9rem" data-en="Submain cock fitting, rain pipe laying and layout planning, explained in Marathi on our channel — 1,790 farmers and dealers already subscribe." data-mr="सबमेन कॉक फिटिंग, रेन पाइप अंथरणे व मांडणीचे नियोजन — आमच्या चॅनेलवर मराठीत समजावले आहे. १,७९० शेतकरी व वितरक आधीच सदस्य आहेत.">Submain cock fitting, rain pipe laying and layout planning, explained in Marathi on our channel — 1,790 farmers and dealers already subscribe.</p>
+    <a class="btn" style="justify-self:start" href="https://www.youtube.com/@vijayagroindustries652" target="_blank" rel="noopener" data-en="Open the channel" data-mr="चॅनेल उघडा">Open the channel</a>
+  </div>
+</div></section>
+
+<section id="dealer"><div class="wrap">
+  <p class="eyebrow" style="color:#93c5fd" data-en="For dealers" data-mr="वितरकांसाठी">For dealers</p>
+  <h2 data-en="Stock VconAgro in your taluka" data-mr="तुमच्या तालुक्यात व्हीकॉनअ‍ॅग्रो ठेवा">Stock VconAgro in your taluka</h2>
+  <p class="lede" style="color:#b6c7e3" data-en="We are adding dealers across Solapur, Pune, Satara, Sangli, Osmanabad and the Marathwada belt. Direct factory rates, no middle layer." data-mr="सोलापूर, पुणे, सातारा, सांगली, उस्मानाबाद व मराठवाडा पट्ट्यात आम्ही वितरक जोडत आहोत. थेट कारखाना दर, मधला स्तर नाही.">We are adding dealers across Solapur, Pune, Satara, Sangli, Osmanabad and the Marathwada belt. Direct factory rates, no middle layer.</p>
+  <div class="dgrid">
+    <div class="dcard"><h3 data-en="Factory rates" data-mr="कारखाना दर">Factory rates</h3><p data-en="Slab pricing by volume, settled in writing before the season starts." data-mr="प्रमाणानुसार दरपत्रक, हंगाम सुरू होण्यापूर्वी लेखी निश्चित.">Slab pricing by volume, settled in writing before the season starts.</p></div>
+    <div class="dcard"><h3 data-en="Season stocking" data-mr="हंगामी साठा">Season stocking</h3><p data-en="Plan your Kharif and Rabi stock with us; we hold and release against your schedule." data-mr="खरीप व रब्बी साठ्याचे नियोजन आमच्यासोबत करा; तुमच्या वेळापत्रकानुसार माल राखून दिला जातो.">Plan your Kharif and Rabi stock with us; we hold and release against your schedule.</p></div>
+    <div class="dcard"><h3 data-en="Display &amp; demo support" data-mr="प्रदर्शन व प्रात्यक्षिक मदत">Display &amp; demo support</h3><p data-en="Sample boards, size charts and a field demo at your counter when you open the line." data-mr="नमुना बोर्ड, आकार तक्ते आणि लाइन सुरू करताना तुमच्या दुकानावर शेतातील प्रात्यक्षिक.">Sample boards, size charts and a field demo at your counter when you open the line.</p></div>
+  </div>
+  <div class="cta-row"><a class="btn" href="#contact" data-en="Apply as a dealer" data-mr="वितरक म्हणून अर्ज करा">Apply as a dealer</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <p class="eyebrow" data-en="Contact" data-mr="संपर्क">Contact</p>
+  <h2 data-en="Factory and office" data-mr="कारखाना व कार्यालय">Factory and office</h2>
+  <div class="split" style="margin-top:2rem;align-items:start">
+    <div class="cbox">
+      <div class="person"><div><b data-en="Sales — primary" data-mr="विक्री — मुख्य">Sales — primary</b><span data-en="Farmers and dealers" data-mr="शेतकरी व वितरक">Farmers and dealers</span></div><a href="tel:+918793552525">87935 52525</a></div>
+      <div class="person"><div><b data-en="Sales — second line" data-mr="विक्री — दुसरा क्रमांक">Sales — second line</b><span data-en="If the first is busy" data-mr="पहिला व्यस्त असल्यास">If the first is busy</span></div><a href="tel:+917020242724">70202 42724</a></div>
+      <div class="person"><div><b data-en="Factory" data-mr="कारखाना">Factory</b><span data-en="Plot A-210, Chincholi MIDC, near Jai-Jui Hotel, Solapur–Pune Highway, Pakani Phata, Solapur 413255" data-mr="प्लॉट ए-२१०, चिंचोली एमआयडीसी, जय-जुई हॉटेलजवळ, सोलापूर–पुणे महामार्ग, पाकणी फाटा, सोलापूर ४१३२५५">Plot A-210, Chincholi MIDC, near Jai-Jui Hotel, Solapur–Pune Highway, Pakani Phata, Solapur 413255</span></div><a href="https://maps.google.com/?q=Chincholi+MIDC+Solapur" target="_blank" rel="noopener" data-en="Map" data-mr="नकाशा">Map</a></div>
+      <div class="person"><div><b data-en="Office" data-mr="कार्यालय">Office</b><span data-en="3B/2D/2, Murarji Peth, Nirale Vasti Road, near Birajdar Hospital, Solapur 413001" data-mr="३बी/२डी/२, मुरारजी पेठ, निराळे वस्ती रोड, बिराजदार हॉस्पिटलजवळ, सोलापूर ४१३००१">3B/2D/2, Murarji Peth, Nirale Vasti Road, near Birajdar Hospital, Solapur 413001</span></div><a href="https://maps.google.com/?q=Vijay+Agro+Industries+Murarji+Peth+Solapur" target="_blank" rel="noopener" data-en="Map" data-mr="नकाशा">Map</a></div>
+      <div class="person"><div><b>Instagram</b><span data-en="Product photos" data-mr="उत्पादन छायाचित्रे">Product photos</span></div><a href="https://www.instagram.com/vijay_agro_industries/" target="_blank" rel="noopener">@vijay_agro_industries</a></div>
+      <div style="margin-top:1rem"><a class="btn wa" style="width:100%;justify-content:center" href="https://wa.me/918793552525" target="_blank" rel="noopener" data-en="WhatsApp us" data-mr="व्हॉट्सअ‍ॅप करा">WhatsApp us</a></div>
+    </div>
+    <div class="cbox">
+      <form onsubmit="sent(event)">
+        <div class="f2">
+          <div><label data-en="Name" data-mr="नाव">Name</label><input required></div>
+          <div><label data-en="Mobile" data-mr="मोबाइल">Mobile</label><input required type="tel" inputmode="numeric"></div>
+        </div>
+        <div class="f2">
+          <div><label data-en="I am a" data-mr="मी आहे">I am a</label><select><option data-en="Farmer" data-mr="शेतकरी">Farmer</option><option data-en="Dealer" data-mr="वितरक">Dealer</option><option data-en="Contractor" data-mr="कंत्राटदार">Contractor</option></select></div>
+          <div><label data-en="Taluka / district" data-mr="तालुका / जिल्हा">Taluka / district</label><input placeholder="Pandharpur, Solapur"></div>
+        </div>
+        <div class="f2">
+          <div><label data-en="Product" data-mr="उत्पादन">Product</label><select><option data-en="Rain pipe" data-mr="रेन पाइप">Rain pipe</option><option data-en="Subline pipe" data-mr="सबलाइन पाइप">Subline pipe</option><option data-en="Inline / flat inline" data-mr="इनलाइन / फ्लॅट इनलाइन">Inline / flat inline</option><option data-en="Fittings" data-mr="फिटिंग्ज">Fittings</option><option data-en="Mulching paper" data-mr="मल्चिंग पेपर">Mulching paper</option></select></div>
+          <div><label data-en="Area (acres)" data-mr="क्षेत्र (एकर)">Area (acres)</label><input inputmode="numeric" placeholder="2"></div>
+        </div>
+        <div><label data-en="What do you need" data-mr="तुम्हाला काय हवे">What do you need</label><textarea rows="3" placeholder="40mm rain pipe for 2 acres onion, with cocks and end caps"></textarea></div>
+        <button class="btn navy" type="submit" data-en="Send enquiry" data-mr="चौकशी पाठवा">Send enquiry</button>
+        <div class="msg" id="ok" data-en="Thank you. In the live site this becomes a dealer or farmer enquiry in your CRM, with the taluka and crop already filled in." data-mr="धन्यवाद. प्रत्यक्ष वेबसाइटवर ही चौकशी तालुका व पिकासह थेट तुमच्या सीआरएममध्ये नोंदली जाते.">Thank you. In the live site this becomes a dealer or farmer enquiry in your CRM, with the taluka and crop already filled in.</div>
+      </form>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <div class="mark" style="font-family:var(--disp);font-size:1.5rem;color:#fff">V<span style="color:#f87171">CON</span>AGRO</div>
+      <p style="margin-top:.5rem" data-en="Vijay Agro Industries, Chincholi MIDC, Solapur. Manufacturer of rain pipe, subline pipe, inline drip, mulching paper and fittings." data-mr="विजय अ‍ॅग्रो इंडस्ट्रीज, चिंचोली एमआयडीसी, सोलापूर. रेन पाइप, सबलाइन पाइप, इनलाइन ड्रिप, मल्चिंग पेपर व फिटिंग्जचे उत्पादक.">Vijay Agro Industries, Chincholi MIDC, Solapur. Manufacturer of rain pipe, subline pipe, inline drip, mulching paper and fittings.</p>
+    </div>
+    <div><h4 data-en="Products" data-mr="उत्पादने">Products</h4><ul>
+      <li><a href="#products" data-en="Rain pipe" data-mr="रेन पाइप">Rain pipe</a></li>
+      <li><a href="#products" data-en="Subline pipe" data-mr="सबलाइन पाइप">Subline pipe</a></li>
+      <li><a href="#products" data-en="Inline &amp; flat inline" data-mr="इनलाइन व फ्लॅट इनलाइन">Inline &amp; flat inline</a></li>
+      <li><a href="#products" data-en="Fittings" data-mr="फिटिंग्ज">Fittings</a></li>
+    </ul></div>
+    <div><h4 data-en="Reach us" data-mr="संपर्क">Reach us</h4><ul>
+      <li><a href="tel:+918793552525">+91 87935 52525</a></li>
+      <li><a href="tel:+917020242724">+91 70202 42724</a></li>
+      <li><a href="https://wa.me/918793552525" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://www.youtube.com/@vijayagroindustries652" target="_blank" rel="noopener">YouTube</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span data-en="© Vijay Agro Industries, Solapur" data-mr="© विजय अ‍ॅग्रो इंडस्ट्रीज, सोलापूर">© Vijay Agro Industries, Solapur</span>
+    <span data-en="Design proposal — Dhanraj" data-mr="डिझाइन प्रस्ताव — धनराज">Design proposal — Dhanraj</span>
+  </div>
+</div></footer>
+
+<a class="wafloat" href="https://wa.me/918793552525" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.44 1.32-1.99 1.37-.53.05-1.02.24-3.44-.72-2.9-1.14-4.73-4.1-4.87-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.29.29-.12.57.16.29.73 1.2 1.56 1.94 1.07.95 1.98 1.25 2.26 1.39.28.14.45.12.61-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.93.28.14.47.21.54.33.07.12.07.69-.18 1.37Z"/></svg>
+</a>
+
+<script>
+function setLang(l){
+  document.documentElement.lang=l==='mr'?'mr':'en';
+  document.body.classList.toggle('mr',l==='mr');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v=l==='mr'?el.getAttribute('data-mr'):el.getAttribute('data-en');
+    if(v) el.textContent=v;
+  });
+  document.getElementById('bEN').setAttribute('aria-pressed',String(l==='en'));
+  document.getElementById('bMR').setAttribute('aria-pressed',String(l==='mr'));
+}
+function sent(e){e.preventDefault();document.getElementById('ok').style.display='block';}
+</script>
+</body>
+</html>
