@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokul Sheti Farm — Native Seed Bank, Pandharpur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Karla:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2a1a0f; --ink-2:#6b533f; --paper:#fdf8ee; --card:#fff;
+  --rust:#9a3412; --rust-2:#c2410c; --leaf:#4d7c0f; --gold:#ca8a04; --line:#e4d7c2;
+  --sans:'Karla',system-ui,-apple-system,sans-serif;
+  --disp:'Bitter',Georgia,serif;
+  --dev:'Noto Sans Devanagari','Nirmala UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65}
+body.mr{font-family:var(--dev),var(--sans)}
+body.mr h1,body.mr h2,body.mr h3{font-family:var(--dev),var(--disp)}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.15;font-weight:700}
+h2{font-size:clamp(1.65rem,3.3vw,2.4rem)}
+.eyebrow{font-family:var(--sans);font-size:.73rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--rust)}
+body.mr .eyebrow{letter-spacing:.03em;text-transform:none}
+.lede{font-size:1.05rem;color:var(--ink-2);max-width:64ch}
+section{padding:clamp(3.2rem,7vw,5.4rem) 0}
+.demo{background:#2a1a0f;color:#fbbf24;font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600}
+
+header{position:sticky;top:0;z-index:50;background:rgba(253,248,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.3rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--rust)}
+.logo b{font-family:var(--disp);font-size:1.18rem;line-height:1.1;display:block;color:var(--ink)}
+.logo small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);font-weight:700}
+body.mr .logo small{letter-spacing:.02em;text-transform:none}
+nav{margin-left:auto;display:flex;gap:1.25rem}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.89rem;font-weight:500}
+nav a:hover{color:var(--rust)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:.32rem .7rem;font:700 .77rem var(--sans);color:var(--ink-2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--rust);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--rust);color:#fff;padding:.7rem 1.25rem;border-radius:999px;text-decoration:none;font-weight:700;font-size:.9rem;border:0;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--rust-2);transform:translateY(-1px)}
+.btn.wa{background:#1f8a4c}
+.btn.ghost{background:transparent;color:var(--rust);border:1.5px solid var(--rust)}
+.btn.ghost:hover{background:var(--rust);color:#fff}
+
+.hero{padding:clamp(3rem,7vw,5rem) 0 0;background:
+  radial-gradient(900px 400px at 85% 10%,rgba(202,138,4,.14),transparent 60%),
+  radial-gradient(700px 400px at 10% 90%,rgba(77,124,15,.12),transparent 60%);}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.6rem);max-width:16ch}
+.hero h1 em{font-style:normal;color:var(--rust)}
+.cta-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.8rem}
+.proof{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.proof div b{font-family:var(--disp);font-size:1.75rem;color:var(--leaf);display:block;line-height:1}
+.proof div span{font-size:.78rem;color:var(--ink-2)}
+.jar{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.5rem;box-shadow:0 18px 40px -28px rgba(42,26,15,.4)}
+.jar h3{font-size:1.02rem;margin-bottom:.9rem}
+.seedrow{display:flex;align-items:center;gap:.8rem;padding:.6rem 0;border-bottom:1px dashed var(--line)}
+.seedrow:last-child{border:0}
+.dot{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:.8rem}
+.seedrow b{font-size:.92rem;display:block}
+.seedrow span{font-size:.76rem;color:var(--ink-2)}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem;transition:.2s}
+.card:hover{border-color:var(--leaf);box-shadow:0 12px 28px -20px rgba(42,26,15,.45)}
+.card h3{font-size:1.12rem;margin:.4rem 0 .3rem}
+.card p{font-size:.9rem;color:var(--ink-2)}
+.cnt{font-family:var(--disp);font-size:.8rem;font-weight:700;color:var(--gold);letter-spacing:.06em}
+.season{display:inline-flex;gap:.35rem;margin-top:.85rem;flex-wrap:wrap}
+.pill{font-size:.7rem;font-weight:700;padding:.2rem .5rem;border-radius:4px;background:#f0ead9;color:var(--ink-2)}
+.pill.on{background:#dcfce7;color:#166534}
+
+.band{background:var(--ink);color:#f3e9da}
+.band h2{color:#fff}
+.band .lede{color:#cbb9a3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.2rem;counter-reset:s}
+.step{position:relative;padding-top:2.4rem}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:32px;height:32px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:.95rem}
+.step h3{font-size:1rem;color:#fff;margin-bottom:.3rem}
+.step p{font-size:.86rem;color:#cbb9a3}
+
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.quote{border-left:3px solid var(--gold);padding-left:1.2rem;font-family:var(--disp);font-size:1.12rem;color:var(--ink);line-height:1.5}
+
+#order{background:#f5ebd9}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.person{display:flex;justify-content:space-between;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.person:last-of-type{border:0}
+.person b{display:block;font-size:.96rem}
+.person span{font-size:.78rem;color:var(--ink-2)}
+.person a{color:var(--rust);font-weight:700;text-decoration:none;white-space:nowrap;font-size:.92rem}
+form{display:grid;gap:.8rem}
+label{font-size:.8rem;font-weight:700;color:var(--ink-2);display:block;margin-bottom:.25rem}
+input,select,textarea{width:100%;padding:.68rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:.91rem;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--leaf);outline-offset:1px;border-color:transparent}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.msg{display:none;background:#dcfce7;border:1px solid var(--leaf);color:#166534;border-radius:8px;padding:.7rem;font-size:.87rem;margin-top:.5rem}
+
+footer{background:var(--ink);color:#a89177;padding:2.5rem 0;font-size:.85rem}
+footer a{color:#e7d9c4;text-decoration:none}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-family:var(--sans);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem}
+body.mr footer h4{letter-spacing:0;text-transform:none}
+footer ul{list-style:none;display:grid;gap:.38rem}
+.fbot{border-top:1px solid #45301d;padding-top:1.2rem;font-size:.77rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:60;background:#1f8a4c;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.26);text-decoration:none}
+@media(max-width:900px){.hero-grid,.story,.g3,.g2,.steps,.fgrid{grid-template-columns:1fr}nav{display:none}.f2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo" data-en="Design proposal prepared by 360 Degree Cloud — not a live website" data-mr="३६० डिग्री क्लाउडने तयार केलेला डिझाइन प्रस्ताव — ही प्रत्यक्ष वेबसाइट नाही">Design proposal prepared by 360 Degree Cloud — not a live website</div>
+
+<header><div class="wrap bar">
+  <a class="logo" href="#top">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#9a3412"/><path d="M17 7c-4 4-6 7-6 10.5a6 6 0 0 0 12 0C23 14 21 11 17 7Z" fill="#fdf8ee"/><path d="M17 11v12" stroke="#9a3412" stroke-width="1.4"/></svg>
+    <span><b data-en="Gokul Sheti Farm" data-mr="गोकुळ शेती फार्म">Gokul Sheti Farm</b><small data-en="Native seed bank · Pandharpur" data-mr="देशी बीज बँक · पंढरपूर">Native seed bank · Pandharpur</small></span>
+  </a>
+  <nav>
+    <a href="#catalogue" data-en="Seed catalogue" data-mr="बियाणे सूची">Seed catalogue</a>
+    <a href="#how" data-en="How to order" data-mr="ऑर्डर कशी करावी">How to order</a>
+    <a href="#story" data-en="Our story" data-mr="आमची कहाणी">Our story</a>
+    <a href="#order" data-en="Contact" data-mr="संपर्क">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="bEN" aria-pressed="true" onclick="setLang('en')">EN</button>
+    <button id="bMR" aria-pressed="false" onclick="setLang('mr')">मराठी</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow" data-en="Traditional seed bank · Pandharpur, Solapur · Delivery across India" data-mr="पारंपरिक बीज बँक · पंढरपूर, सोलापूर · भारतभर घरपोच">Traditional seed bank · Pandharpur, Solapur · Delivery across India</p>
+      <h1 data-en="The seeds your grandmother grew, saved and ready to sow." data-mr="तुमच्या आजीने पिकवलेली बियाणी — जतन केलेली, पेरणीस तयार.">The seeds your grandmother grew, saved and ready to sow.</h1>
+      <p class="lede" style="margin-top:1rem" data-en="Open-pollinated gavran varieties of vegetables, millets, beans and flowers — grown out on our own land at Pandharpur, hand-cleaned and couriered anywhere in India. Save your own seed from them next season." data-mr="भाजीपाला, तृणधान्ये, शेंगा व फुलांची खुल्या परागीकरणाची गावरान वाणे — पंढरपूरच्या आमच्या शेतात पिकवलेली, हाताने स्वच्छ केलेली आणि भारतात कुठेही कुरियरने. पुढच्या हंगामात त्यातूनच स्वतःचे बियाणे राखा.">Open-pollinated gavran varieties of vegetables, millets, beans and flowers — grown out on our own land at Pandharpur, hand-cleaned and couriered anywhere in India. Save your own seed from them next season.</p>
+      <div class="cta-row">
+        <a class="btn wa" href="https://wa.me/917820919805?text=Namaskar%2C%20I%20want%20to%20order%20seeds%20from%20Gokul%20Sheti%20Farm" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर ऑर्डर करा">Order on WhatsApp</a>
+        <a class="btn ghost" href="#catalogue" data-en="Browse the catalogue" data-mr="सूची पहा">Browse the catalogue</a>
+      </div>
+      <div class="proof">
+        <div><b>500+</b><span data-en="Traditional varieties in the bank" data-mr="बँकेतील पारंपरिक वाणे">Traditional varieties in the bank</span></div>
+        <div><b>2018</b><span data-en="Saving seed since" data-mr="बीज संवर्धन सुरू">Saving seed since</span></div>
+        <div><b data-en="All India" data-mr="भारतभर">All India</b><span data-en="Courier delivery" data-mr="कुरियर सेवा">Courier delivery</span></div>
+      </div>
+    </div>
+    <div class="jar">
+      <h3 data-en="In the bank right now" data-mr="सध्या बँकेत उपलब्ध">In the bank right now</h3>
+      <div class="seedrow"><span class="dot" style="background:#fee2e2">🍅</span><span><b data-en="50+ desi tomato varieties" data-mr="५० हून अधिक देशी टोमॅटो वाणे">50+ desi tomato varieties</b><span data-en="Including black and striped types" data-mr="काळ्या व पट्टेदार प्रकारांसह">Including black and striped types</span></span></div>
+      <div class="seedrow"><span class="dot" style="background:#fef3c7">🎃</span><span><b data-en="20+ pumpkin varieties" data-mr="२० हून अधिक भोपळ्याची वाणे">20+ pumpkin varieties</b><span data-en="Chikki, white and field types" data-mr="चिक्की, पांढरा व रानभोपळा">Chikki, white and field types</span></span></div>
+      <div class="seedrow"><span class="dot" style="background:#fef9c3">🌽</span><span><b data-en="Rainbow and black maize" data-mr="रंगीत व काळा मका">Rainbow and black maize</b><span data-en="Heirloom corn, grown out yearly" data-mr="वंशपरंपरागत मका, दरवर्षी पिकवलेला">Heirloom corn, grown out yearly</span></span></div>
+      <div class="seedrow"><span class="dot" style="background:#dcfce7">🌿</span><span><b data-en="80 types of desi banana suckers" data-mr="८० प्रकारचे देशी केळीचे कंद">80 types of desi banana suckers</b><span data-en="Dispatched in season only" data-mr="फक्त हंगामातच पाठवले जातात">Dispatched in season only</span></span></div>
+      <div class="seedrow"><span class="dot" style="background:#ede9fe">🧅</span><span><b data-en="Onion seed, our own production" data-mr="कांदा बियाणे, आमचे स्वतःचे उत्पादन">Onion seed, our own production</b><span data-en="Green Grover onion seed" data-mr="ग्रीन ग्रोव्हर कांदा बियाणे">Green Grover onion seed</span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="catalogue"><div class="wrap">
+  <p class="eyebrow" data-en="Seed catalogue" data-mr="बियाणे सूची">Seed catalogue</p>
+  <h2 data-en="What we keep, by category" data-mr="आमच्याकडील वर्गवारी">What we keep, by category</h2>
+  <p class="lede" style="margin-top:.5rem" data-en="Every packet is open-pollinated, so the seed you harvest comes true next year. Message us for the current variety list and packet rates in any category." data-mr="प्रत्येक पाकीट खुल्या परागीकरणाचे आहे, त्यामुळे तुम्ही काढलेले बियाणे पुढच्या वर्षी तसेच उगवते. कोणत्याही वर्गातील सध्याची वाण यादी व पाकीट दरांसाठी संदेश पाठवा.">Every packet is open-pollinated, so the seed you harvest comes true next year. Message us for the current variety list and packet rates in any category.</p>
+
+  <div class="grid g3" style="margin-top:2rem">
+    <div class="card"><span class="cnt" data-en="LEAFY" data-mr="पालेभाज्या">LEAFY</span><h3 data-en="Leafy vegetables" data-mr="पालेभाज्या">Leafy vegetables</h3><p data-en="Methi, palak, shepu, ambadi, chuka, chawli leaves and local greens that are hard to find as seed." data-mr="मेथी, पालक, शेपू, अंबाडी, चुका, चवळीची पाने आणि बियाणे म्हणून दुर्मिळ असलेल्या स्थानिक भाज्या.">Methi, palak, shepu, ambadi, chuka, chawli leaves and local greens that are hard to find as seed.</p><div class="season"><span class="pill on" data-en="Kharif" data-mr="खरीप">Kharif</span><span class="pill on" data-en="Rabi" data-mr="रब्बी">Rabi</span></div></div>
+    <div class="card"><span class="cnt" data-en="FRUIT VEG" data-mr="फळभाज्या">FRUIT VEG</span><h3 data-en="Fruit vegetables" data-mr="फळभाज्या">Fruit vegetables</h3><p data-en="Tomato, brinjal, chilli, pumpkin, gourds and cucumbers — including the one-foot chilli and the black tomato." data-mr="टोमॅटो, वांगी, मिरची, भोपळा, दोडका, काकडी — एक फुटी मिरची व काळ्या टोमॅटोसह.">Tomato, brinjal, chilli, pumpkin, gourds and cucumbers — including the one-foot chilli and the black tomato.</p><div class="season"><span class="pill on" data-en="Kharif" data-mr="खरीप">Kharif</span><span class="pill on" data-en="Summer" data-mr="उन्हाळी">Summer</span></div></div>
+    <div class="card"><span class="cnt" data-en="MILLETS" data-mr="तृणधान्ये">MILLETS</span><h3 data-en="Millets &amp; grains" data-mr="तृणधान्ये व धान्य">Millets &amp; grains</h3><p data-en="Jowar, bajra, ragi, rajgira and heirloom maize — the grains that hold through a dry year." data-mr="ज्वारी, बाजरी, नाचणी, राजगिरा व वंशपरंपरागत मका — कोरड्या वर्षातही तग धरणारी धान्ये.">Jowar, bajra, ragi, rajgira and heirloom maize — the grains that hold through a dry year.</p><div class="season"><span class="pill on" data-en="Kharif" data-mr="खरीप">Kharif</span><span class="pill" data-en="Rabi" data-mr="रब्बी">Rabi</span></div></div>
+    <div class="card"><span class="cnt" data-en="BEANS" data-mr="शेंगा">BEANS</span><h3 data-en="Beans &amp; pulses" data-mr="शेंगा व कडधान्ये">Beans &amp; pulses</h3><p data-en="Lashkari wal, chawli, ghevda, tur and field beans kept from local lines." data-mr="लष्करी वाल, चवळी, घेवडा, तूर व स्थानिक वाणांतून जतन केलेल्या शेंगा.">Lashkari wal, chawli, ghevda, tur and field beans kept from local lines.</p><div class="season"><span class="pill on" data-en="Rabi" data-mr="रब्बी">Rabi</span></div></div>
+    <div class="card"><span class="cnt" data-en="ROOTS &amp; TUBERS" data-mr="कंदमुळे">ROOTS &amp; TUBERS</span><h3 data-en="Roots, tubers &amp; suckers" data-mr="कंदमुळे व कंद">Roots, tubers &amp; suckers</h3><p data-en="Sweet potato, yam, turmeric and 80 kinds of desi banana sucker, lifted and sent in season." data-mr="रताळे, सुरण, हळद व ८० प्रकारचे देशी केळीचे कंद — हंगामात काढून पाठवले जातात.">Sweet potato, yam, turmeric and 80 kinds of desi banana sucker, lifted and sent in season.</p><div class="season"><span class="pill on" data-en="In season" data-mr="हंगामात">In season</span></div></div>
+    <div class="card"><span class="cnt" data-en="FLOWERS &amp; TREES" data-mr="फुले व झाडे">FLOWERS &amp; TREES</span><h3 data-en="Flowers, moringa &amp; saplings" data-mr="फुले, शेवगा व रोपे">Flowers, moringa &amp; saplings</h3><p data-en="Marigold, kardai, local flowers, moringa, coconut and mango saplings." data-mr="झेंडू, करडई, स्थानिक फुले, शेवगा, नारळ व आंब्याची रोपे.">Marigold, kardai, local flowers, moringa, coconut and mango saplings.</p><div class="season"><span class="pill on" data-en="Year round" data-mr="वर्षभर">Year round</span></div></div>
+  </div>
+</div></section>
+
+<section id="how" class="band"><div class="wrap">
+  <p class="eyebrow" style="color:var(--gold)" data-en="How to order" data-mr="ऑर्डर कशी करावी">How to order</p>
+  <h2 data-en="Four steps, start to sowing" data-mr="चार पायऱ्या, ऑर्डरपासून पेरणीपर्यंत">Four steps, start to sowing</h2>
+  <p class="lede" data-en="No forms to puzzle over. Message the list you want and we handle the rest." data-mr="गुंतागुंतीचे फॉर्म नाहीत. हवी असलेली यादी पाठवा, बाकी आम्ही पाहतो.">No forms to puzzle over. Message the list you want and we handle the rest.</p>
+  <div class="steps">
+    <div class="step"><h3 data-en="Send your list" data-mr="यादी पाठवा">Send your list</h3><p data-en="WhatsApp the crops and quantities. Not sure what suits your soil? Ask." data-mr="पिके व प्रमाण व्हॉट्सअ‍ॅपवर पाठवा. तुमच्या जमिनीला काय योग्य, हे विचारा.">WhatsApp the crops and quantities. Not sure what suits your soil? Ask.</p></div>
+    <div class="step"><h3 data-en="We confirm stock" data-mr="उपलब्धता कळवतो">We confirm stock</h3><p data-en="You get the packet rate, the courier charge and the sowing window for each variety." data-mr="प्रत्येक वाणाचा पाकीट दर, कुरियर खर्च व पेरणीचा काळ कळवला जातो.">You get the packet rate, the courier charge and the sowing window for each variety.</p></div>
+    <div class="step"><h3 data-en="Pay by UPI" data-mr="यूपीआयने पैसे भरा">Pay by UPI</h3><p data-en="Pay on the same chat. A receipt comes back to you." data-mr="त्याच चॅटवर पैसे भरा. पावती लगेच मिळते.">Pay on the same chat. A receipt comes back to you.</p></div>
+    <div class="step"><h3 data-en="Seed reaches you" data-mr="बियाणे घरी पोहोचते">Seed reaches you</h3><p data-en="Couriered anywhere in India with a sowing note in Marathi inside the packet." data-mr="भारतात कुठेही कुरियरने, पाकिटात मराठी पेरणी सूचनेसह.">Couriered anywhere in India with a sowing note in Marathi inside the packet.</p></div>
+  </div>
+</div></section>
+
+<section id="story"><div class="wrap story">
+  <div>
+    <p class="eyebrow" data-en="Our story" data-mr="आमची कहाणी">Our story</p>
+    <h2 data-en="One farm, five hundred lines kept alive" data-mr="एक शेत, पाचशे वाणांचे जतन">One farm, five hundred lines kept alive</h2>
+    <p class="lede" style="margin-top:.7rem" data-en="Pratik More came back to Pandharpur from a gurukul in Palghar and started saving native seed in 2018. What began as a few jars is now a working bank on five and a half acres, grown out and renewed every season so the stock stays viable." data-mr="प्रतिक मोरे पालघरच्या गुरुकुलातून पंढरपूरला परतले आणि २०१८ मध्ये देशी बियाणे जतन करू लागले. काही बरण्यांपासून सुरू झालेली ही बँक आज साडेपाच एकरांवर चालते, दर हंगामात पिकवून बियाणे ताजे ठेवले जाते.">Pratik More came back to Pandharpur from a gurukul in Palghar and started saving native seed in 2018. What began as a few jars is now a working bank on five and a half acres, grown out and renewed every season so the stock stays viable.</p>
+    <p class="quote" style="margin-top:1.4rem" data-en="“Take the seed. Grow it. Return double next season, and the bank grows for everyone.”" data-mr="“बियाणे घ्या. पिकवा. पुढच्या हंगामात दुप्पट परत करा — बँक सर्वांसाठी वाढते.”">“Take the seed. Grow it. Return double next season, and the bank grows for everyone.”</p>
+    <p style="font-size:.85rem;color:var(--ink-2);margin-top:.6rem" data-en="The seed-exchange practice the farm is known for." data-mr="या शेताची ओळख असलेली बीज देवाणघेवाण पद्धत.">The seed-exchange practice the farm is known for.</p>
+  </div>
+  <div class="grid" style="gap:1rem">
+    <div class="card"><h3 data-en="Grown out, not stored and forgotten" data-mr="साठवून विसरलेले नव्हे, दरवर्षी पिकवलेले">Grown out, not stored and forgotten</h3><p data-en="Each line is sown again every year on our own land, so germination holds and the variety stays true." data-mr="प्रत्येक वाण दरवर्षी आमच्या शेतात पुन्हा पेरले जाते, त्यामुळे उगवणक्षमता टिकते व वाण शुद्ध राहते.">Each line is sown again every year on our own land, so germination holds and the variety stays true.</p></div>
+    <div class="card"><h3 data-en="Open-pollinated, always" data-mr="नेहमीच खुले परागीकरण">Open-pollinated, always</h3><p data-en="No hybrids. You can keep seed from your own harvest instead of buying again every season." data-mr="संकरित नाही. दर हंगामात विकत घेण्याऐवजी तुमच्याच पिकातून बियाणे राखता येते.">No hybrids. You can keep seed from your own harvest instead of buying again every season.</p></div>
+    <div class="card"><h3 data-en="Known beyond Solapur" data-mr="सोलापूरबाहेरही परिचित">Known beyond Solapur</h3><p data-en="Covered in the national farming press and followed by thousands of growers online." data-mr="राष्ट्रीय कृषी माध्यमांत दखल आणि ऑनलाइन हजारो शेतकऱ्यांचा पाठिंबा.">Covered in the national farming press and followed by thousands of growers online.</p></div>
+  </div>
+</div></section>
+
+<section id="order"><div class="wrap">
+  <p class="eyebrow" data-en="Order &amp; contact" data-mr="ऑर्डर व संपर्क">Order &amp; contact</p>
+  <h2 data-en="Tell us what you want to sow" data-mr="तुम्हाला काय पेरायचे आहे ते सांगा">Tell us what you want to sow</h2>
+  <div class="story" style="margin-top:2rem;align-items:start">
+    <div class="cbox">
+      <div class="person"><div><b>Pratik More</b><span data-en="Orders &amp; variety advice" data-mr="ऑर्डर व वाण मार्गदर्शन">Orders &amp; variety advice</span></div><a href="tel:+917820919805">78209 19805</a></div>
+      <div class="person"><div><b data-en="Second line" data-mr="दुसरा क्रमांक">Second line</b><span data-en="If the first is busy" data-mr="पहिला व्यस्त असल्यास">If the first is busy</span></div><a href="tel:+918956919805">89569 19805</a></div>
+      <div class="person"><div><b data-en="Farm" data-mr="शेत">Farm</b><span data-en="Pandharpur, Dist. Solapur 413304" data-mr="पंढरपूर, जि. सोलापूर ४१३३०४">Pandharpur, Dist. Solapur 413304</span></div><a href="https://maps.google.com/?q=Pandharpur+Solapur" target="_blank" rel="noopener" data-en="Map" data-mr="नकाशा">Map</a></div>
+      <div class="person"><div><b>Instagram</b><span data-en="Daily photos from the field" data-mr="शेतातील रोजची छायाचित्रे">Daily photos from the field</span></div><a href="https://www.instagram.com/gokulfarmseeds/" target="_blank" rel="noopener">@gokulfarmseeds</a></div>
+      <div style="margin-top:1rem"><a class="btn wa" style="width:100%;justify-content:center" href="https://wa.me/917820919805?text=Namaskar%2C%20I%20want%20to%20order%20seeds" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर ऑर्डर करा">Order on WhatsApp</a></div>
+    </div>
+    <div class="cbox">
+      <form onsubmit="sent(event)">
+        <div class="f2">
+          <div><label data-en="Your name" data-mr="तुमचे नाव">Your name</label><input required></div>
+          <div><label data-en="Mobile" data-mr="मोबाइल">Mobile</label><input required type="tel" inputmode="numeric"></div>
+        </div>
+        <div class="f2">
+          <div><label data-en="District" data-mr="जिल्हा">District</label><input placeholder="Solapur"></div>
+          <div><label data-en="Sowing season" data-mr="पेरणी हंगाम">Sowing season</label>
+            <select><option data-en="Kharif" data-mr="खरीप">Kharif</option><option data-en="Rabi" data-mr="रब्बी">Rabi</option><option data-en="Summer" data-mr="उन्हाळी">Summer</option><option data-en="Not sure" data-mr="निश्चित नाही">Not sure</option></select></div>
+        </div>
+        <div><label data-en="Seeds you want" data-mr="तुम्हाला हवी असलेली बियाणी">Seeds you want</label><textarea rows="4" placeholder="e.g. black tomato 2 packets, lashkari wal 1 kg, rainbow maize"></textarea></div>
+        <button class="btn" type="submit" data-en="Send seed request" data-mr="बियाणे मागणी पाठवा">Send seed request</button>
+        <div class="msg" id="ok" data-en="Thank you. In the live site this arrives as an order you can price and track, instead of being lost in the DMs." data-mr="धन्यवाद. प्रत्यक्ष वेबसाइटवर ही मागणी ऑर्डर म्हणून येते — डीएममध्ये हरवत नाही.">Thank you. In the live site this arrives as an order you can price and track, instead of being lost in the DMs.</div>
+      </form>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <h4 style="font-family:var(--disp);font-size:1.1rem;letter-spacing:0;text-transform:none" data-en="Gokul Sheti Farm" data-mr="गोकुळ शेती फार्म">Gokul Sheti Farm</h4>
+      <p data-en="Traditional seed bank and onion seed producer, Pandharpur, Dist. Solapur. Also trading as Green Grover." data-mr="पारंपरिक बीज बँक व कांदा बियाणे उत्पादक, पंढरपूर, जि. सोलापूर. ग्रीन ग्रोव्हर या नावानेही व्यवहार.">Traditional seed bank and onion seed producer, Pandharpur, Dist. Solapur. Also trading as Green Grover.</p>
+    </div>
+    <div><h4 data-en="Catalogue" data-mr="सूची">Catalogue</h4><ul>
+      <li><a href="#catalogue" data-en="Leafy vegetables" data-mr="पालेभाज्या">Leafy vegetables</a></li>
+      <li><a href="#catalogue" data-en="Fruit vegetables" data-mr="फळभाज्या">Fruit vegetables</a></li>
+      <li><a href="#catalogue" data-en="Millets &amp; grains" data-mr="तृणधान्ये">Millets &amp; grains</a></li>
+      <li><a href="#catalogue" data-en="Beans &amp; pulses" data-mr="शेंगा">Beans &amp; pulses</a></li>
+    </ul></div>
+    <div><h4 data-en="Reach us" data-mr="संपर्क">Reach us</h4><ul>
+      <li><a href="tel:+917820919805">+91 78209 19805</a></li>
+      <li><a href="https://wa.me/917820919805" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://www.instagram.com/gokulfarmseeds/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span data-en="© Gokul Sheti Farm, Pandharpur" data-mr="© गोकुळ शेती फार्म, पंढरपूर">© Gokul Sheti Farm, Pandharpur</span>
+    <span data-en="Design proposal — 360 Degree Cloud" data-mr="डिझाइन प्रस्ताव — ३६० डिग्री क्लाउड">Design proposal — 360 Degree Cloud</span>
+  </div>
+</div></footer>
+
+<a class="wafloat" href="https://wa.me/917820919805" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.44 1.32-1.99 1.37-.53.05-1.02.24-3.44-.72-2.9-1.14-4.73-4.1-4.87-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.29.29-.12.57.16.29.73 1.2 1.56 1.94 1.07.95 1.98 1.25 2.26 1.39.28.14.45.12.61-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.93.28.14.47.21.54.33.07.12.07.69-.18 1.37Z"/></svg>
+</a>
+
+<script>
+function setLang(l){
+  document.documentElement.lang=l==='mr'?'mr':'en';
+  document.body.classList.toggle('mr',l==='mr');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v=l==='mr'?el.getAttribute('data-mr'):el.getAttribute('data-en');
+    if(v) el.textContent=v;
+  });
+  document.getElementById('bEN').setAttribute('aria-pressed',String(l==='en'));
+  document.getElementById('bMR').setAttribute('aria-pressed',String(l==='mr'));
+}
+function sent(e){e.preventDefault();document.getElementById('ok').style.display='block';}
+</script>
+</body>
+</html>
