@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KAVACH — Green N Eco Solution, Jalgaon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10251a; --ink-2:#2f4a3c; --paper:#f6f3ea; --card:#fffdf7;
+  --green:#14532d; --green-2:#1f6b3b; --lime:#b8d94a; --line:#d9d3c2; --accent:#c2410c;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --disp:'Fraunces',Georgia,serif;
+  --dev:'Noto Sans Devanagari','Nirmala UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.62;-webkit-font-smoothing:antialiased}
+body.mr{font-family:var(--dev),var(--sans)}
+body.mr h1,body.mr h2,body.mr h3{font-family:var(--dev),var(--disp)}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.12;letter-spacing:-.015em;font-weight:700}
+h2{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:.5rem}
+.eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green-2)}
+body.mr .eyebrow{letter-spacing:.04em}
+.lede{font-size:1.08rem;color:var(--ink-2);max-width:62ch}
+section{padding:clamp(3.4rem,7vw,5.6rem) 0}
+
+/* demo bar */
+.demo{background:#1c1917;color:#fbbf24;font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600;letter-spacing:.02em}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(246,243,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.4rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--disp);font-weight:700;font-size:1.22rem;color:var(--green);text-decoration:none}
+.shield{width:30px;height:34px;flex:none}
+nav{margin-left:auto;display:flex;gap:1.3rem}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.9rem;font-weight:500}
+nav a:hover{color:var(--green)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.lang button{border:0;background:none;padding:.34rem .72rem;font:600 .78rem var(--sans);color:var(--ink-2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--green);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--green);color:#fff;padding:.72rem 1.3rem;border-radius:7px;text-decoration:none;font-weight:600;font-size:.92rem;border:0;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--green-2);transform:translateY(-1px)}
+.btn.wa{background:#1f8a4c}
+.btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.btn.ghost:hover{background:var(--green);color:#fff}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#0f3d23 0%,#14532d 55%,#1a6b3a 100%);color:#f2f7ef;padding:clamp(3.4rem,8vw,6rem) 0 0}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4rem);color:#fff;max-width:17ch}
+.hero .lede{color:#cfe3d2;margin-top:1.1rem;font-size:1.12rem}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.hero .btn.ghost:hover{background:#fff;color:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.18);margin-top:3.4rem;border-radius:10px 10px 0 0;overflow:hidden}
+.stat{background:#13482a;padding:1.15rem 1rem}
+.stat b{display:block;font-family:var(--disp);font-size:1.6rem;color:var(--lime)}
+.stat span{font-size:.78rem;color:#b9d2bd}
+.leafcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.17);border-radius:14px;padding:1.5rem}
+.leafcard h3{color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+.leafcard ul{list-style:none;display:grid;gap:.55rem}
+.leafcard li{display:flex;gap:.6rem;font-size:.9rem;color:#d4e6d7}
+.tick{color:var(--lime);font-weight:700}
+
+/* products */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:1.5rem;transition:.2s}
+.card:hover{border-color:var(--green-2);box-shadow:0 10px 26px -18px rgba(16,37,26,.5)}
+.card h3{font-size:1.18rem;margin-bottom:.35rem}
+.card p{font-size:.92rem;color:var(--ink-2)}
+.tag{display:inline-block;background:#e8f0dc;color:var(--green);font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:.22rem .55rem;border-radius:4px;margin-bottom:.8rem}
+body.mr .tag{letter-spacing:0;text-transform:none}
+table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.9rem}
+th{text-align:left;font-weight:700;color:var(--green);border-bottom:2px solid var(--line);padding:.5rem .4rem;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+body.mr th{letter-spacing:0;text-transform:none}
+td{padding:.5rem .4rem;border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.note{font-size:.8rem;color:#6b6553;margin-top:.7rem}
+
+/* crops */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.5rem}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.44rem 1rem;font-size:.88rem;font-weight:500}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.export{background:var(--green);color:#e7f1e8;border-radius:16px;padding:clamp(1.8rem,4vw,2.8rem)}
+.export h2{color:#fff}
+.flags{display:flex;gap:1.6rem;margin-top:1.4rem;flex-wrap:wrap}
+.flags div b{display:block;font-family:var(--disp);font-size:1.3rem;color:var(--lime)}
+.flags div span{font-size:.8rem}
+
+/* contact */
+#contact{background:#ece7da}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.6rem}
+.person{display:flex;justify-content:space-between;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.person:last-child{border:0}
+.person b{display:block;font-size:.98rem}
+.person span{font-size:.8rem;color:var(--ink-2)}
+.person a{color:var(--green);font-weight:600;text-decoration:none;font-size:.92rem;white-space:nowrap}
+form{display:grid;gap:.85rem}
+label{font-size:.82rem;font-weight:600;color:var(--ink-2);display:block;margin-bottom:.28rem}
+input,select,textarea{width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:7px;font:inherit;font-size:.92rem;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green-2);outline-offset:1px;border-color:transparent}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.msg{display:none;background:#e8f0dc;border:1px solid var(--green-2);color:var(--green);border-radius:7px;padding:.75rem;font-size:.88rem;margin-top:.6rem}
+
+footer{background:var(--ink);color:#9db3a4;padding:2.6rem 0;font-size:.86rem}
+footer a{color:#cfe3d2;text-decoration:none}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.7rem}
+body.mr footer h4{letter-spacing:0;text-transform:none}
+footer ul{list-style:none;display:grid;gap:.4rem}
+.fbot{border-top:1px solid #243a2c;padding-top:1.3rem;font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:60;background:#1f8a4c;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.26);text-decoration:none}
+@media(max-width:900px){.hero-grid,.split,.g3,.g2,.fgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}nav{display:none}.f2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo" data-en="Design proposal prepared by Dhanraj — not a live website" data-mr="धनराज यांनी तयार केलेला डिझाइन प्रस्ताव — ही प्रत्यक्ष वेबसाइट नाही">Design proposal prepared by Dhanraj — not a live website</div>
+
+<header>
+<div class="wrap bar">
+  <a class="logo" href="#top">
+    <svg class="shield" viewBox="0 0 30 34" fill="none" aria-hidden="true"><path d="M15 1 28 6v12c0 8-6 13-13 15C8 31 2 26 2 18V6L15 1Z" fill="#14532d"/><path d="M15 9c-3 3-5 6-5 9a5 5 0 0 0 10 0c0-3-2-6-5-9Z" fill="#b8d94a"/></svg>
+    <span>KAVACH</span>
+  </a>
+  <nav>
+    <a href="#products" data-en="Products" data-mr="उत्पादने">Products</a>
+    <a href="#crops" data-en="Crops" data-mr="पिके">Crops</a>
+    <a href="#why" data-en="Why Kavach" data-mr="कवच का">Why Kavach</a>
+    <a href="#export" data-en="Export" data-mr="निर्यात">Export</a>
+    <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="bEN" aria-pressed="true" onclick="setLang('en')">EN</button>
+    <button id="bMR" aria-pressed="false" onclick="setLang('mr')">मराठी</button>
+  </div>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow" style="color:var(--lime)" data-en="Manufacturer · Jalgaon, Maharashtra · Since 2010" data-mr="उत्पादक · जळगाव, महाराष्ट्र · २०१० पासून">Manufacturer · Jalgaon, Maharashtra · Since 2010</p>
+        <h1 data-en="Covers that protect the crop you already grew." data-mr="तुम्ही पिकवलेले पीक वाचवणारे कवच.">Covers that protect the crop you already grew.</h1>
+        <p class="lede" data-en="KAVACH non-woven covers shield bananas, papaya, pomegranate and vegetables from sunburn, birds, thrips and fog — without another spray. UV-stabilised, breathable, made in our own Jalgaon plant." data-mr="कवच नॉन-वोव्हन कव्हर्स केळी, पपई, डाळिंब आणि भाजीपाला उन्हापासून, पक्ष्यांपासून, थ्रिप्स आणि धुक्यापासून वाचवतात — एकही अतिरिक्त फवारणी न करता. यूव्ही स्थिर, श्वसनक्षम, आमच्याच जळगाव प्रकल्पात तयार.">KAVACH non-woven covers shield bananas, papaya, pomegranate and vegetables from sunburn, birds, thrips and fog — without another spray. UV-stabilised, breathable, made in our own Jalgaon plant.</p>
+        <div class="cta-row">
+          <a class="btn wa" href="https://wa.me/919420388371?text=Hello%20Green%20N%20Eco%2C%20I%20would%20like%20KAVACH%20prices" target="_blank" rel="noopener" data-en="Get prices on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर दर मिळवा">Get prices on WhatsApp</a>
+          <a class="btn ghost" href="#products" data-en="See sizes &amp; rates" data-mr="आकार व दर पहा">See sizes &amp; rates</a>
+        </div>
+      </div>
+      <div class="leafcard">
+        <h3 data-en="What a cover does for you" data-mr="कव्हरमुळे तुम्हाला काय मिळते">What a cover does for you</h3>
+        <ul>
+          <li><span class="tick">✓</span><span data-en="Fewer blemishes, so more fruit reaches top grade" data-mr="डाग कमी, त्यामुळे अधिक फळ उच्च दर्जात जाते">Fewer blemishes, so more fruit reaches top grade</span></li>
+          <li><span class="tick">✓</span><span data-en="Barrier against birds, fruit flies and sucking pests" data-mr="पक्षी, फळमाशी व रसशोषक किडींपासून अडथळा">Barrier against birds, fruit flies and sucking pests</span></li>
+          <li><span class="tick">✓</span><span data-en="Cuts pesticide rounds — suits organic growers" data-mr="फवारण्या कमी होतात — सेंद्रिय शेतीसाठी योग्य">Cuts pesticide rounds — suits organic growers</span></li>
+          <li><span class="tick">✓</span><span data-en="UV-stabilised for two seasons of use" data-mr="दोन हंगाम वापरण्यासाठी यूव्ही स्थिर">UV-stabilised for two seasons of use</span></li>
+          <li><span class="tick">✓</span><span data-en="Water and air pass through; the cover stays on" data-mr="पाणी व हवा आरपार जाते; कव्हर तसेच राहते">Water and air pass through; the cover stays on</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2010</b><span data-en="Manufacturing since" data-mr="उत्पादन सुरू">Manufacturing since</span></div>
+      <div class="stat"><b>17 GSM</b><span data-en="Standard cover weight" data-mr="मानक वजन">Standard cover weight</span></div>
+      <div class="stat"><b>3</b><span data-en="Export markets" data-mr="निर्यात बाजारपेठा">Export markets</span></div>
+      <div class="stat"><b>4.6★</b><span data-en="Google rating" data-mr="गूगल रेटिंग">Google rating</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Products &amp; rates" data-mr="उत्पादने व दर">Products &amp; rates</p>
+    <h2 data-en="Pick the cover that fits your crop" data-mr="तुमच्या पिकासाठी योग्य कव्हर निवडा">Pick the cover that fits your crop</h2>
+    <p class="lede" data-en="Rates below are ex-factory Jalgaon and exclude freight. Bulk and distributor rates on request." data-mr="खालील दर जळगाव कारखान्यातील असून वाहतूक वगळून आहेत. मोठ्या प्रमाणात व वितरक दर विनंतीनुसार.">Rates below are ex-factory Jalgaon and exclude freight. Bulk and distributor rates on request.</p>
+
+    <div class="grid g2" style="margin-top:2rem">
+      <div class="card">
+        <span class="tag" data-en="Bunch cover · 17 GSM" data-mr="घड कव्हर · १७ जीएसएम">Bunch cover · 17 GSM</span>
+        <h3 data-en="Banana bunch cover" data-mr="केळी घड कव्हर">Banana bunch cover</h3>
+        <p data-en="Slipped over the bunch after flowering. Keeps fingers clean, even in colour and free of thrips scarring." data-mr="फुलोऱ्यानंतर घडावर चढवले जाते. फळे स्वच्छ, एकसारख्या रंगाची आणि थ्रिप्सच्या व्रणांपासून मुक्त राहतात.">Slipped over the bunch after flowering. Keeps fingers clean, even in colour and free of thrips scarring.</p>
+        <table>
+          <tr><th data-en="Size (width × length)" data-mr="आकार (रुंदी × लांबी)">Size (width × length)</th><th data-en="Per piece" data-mr="प्रति नग">Per piece</th></tr>
+          <tr><td>31 × 45 in</td><td>₹7.73</td></tr>
+          <tr><td>31 × 48 in</td><td>₹8.25</td></tr>
+          <tr><td>31 × 52 in</td><td>₹8.93</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <span class="tag" data-en="Bunch cover · 17 GSM" data-mr="घड कव्हर · १७ जीएसएम">Bunch cover · 17 GSM</span>
+        <h3 data-en="Papaya bunch cover" data-mr="पपई घड कव्हर">Papaya bunch cover</h3>
+        <p data-en="Wider cut for papaya clusters on the stem. Reduces sunburn on the exposed shoulder of the fruit." data-mr="खोडावरील पपईच्या झुबक्यांसाठी अधिक रुंद. फळाच्या उघड्या भागावरील सनबर्न कमी करते.">Wider cut for papaya clusters on the stem. Reduces sunburn on the exposed shoulder of the fruit.</p>
+        <table>
+          <tr><th data-en="Size (width × length)" data-mr="आकार (रुंदी × लांबी)">Size (width × length)</th><th data-en="Per piece" data-mr="प्रति नग">Per piece</th></tr>
+          <tr><td>48 × 36 in</td><td>₹9.57</td></tr>
+          <tr><td>48 × 48 in</td><td>₹12.77</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:1.3rem">
+      <div class="card">
+        <span class="tag" data-en="Single fruit" data-mr="एकल फळ">Single fruit</span>
+        <h3 data-en="Fruit cover" data-mr="फळ कव्हर">Fruit cover</h3>
+        <p data-en="Bagged over individual pomegranate, guava, mango or custard apple. Sizes 7.5×8, 8×10 and 8×12 inches." data-mr="डाळिंब, पेरू, आंबा किंवा सीताफळाच्या प्रत्येक फळावर. आकार ७.५×८, ८×१० व ८×१२ इंच.">Bagged over individual pomegranate, guava, mango or custard apple. Sizes 7.5×8, 8×10 and 8×12 inches.</p>
+      </div>
+      <div class="card">
+        <span class="tag" data-en="By the roll" data-mr="रोलमध्ये">By the roll</span>
+        <h3 data-en="Crop cover roll" data-mr="पीक कव्हर रोल">Crop cover roll</h3>
+        <p data-en="Laid over rows of tomato, chilli, melon or cabbage against frost, fog and thrips. Widths 5.25, 7, 8 and 10.5 ft; 625 m rolls." data-mr="टोमॅटो, मिरची, खरबूज किंवा कोबीच्या ओळींवर — थंडी, धुके व थ्रिप्सपासून. रुंदी ५.२५, ७, ८ व १०.५ फूट; ६२५ मीटर रोल.">Laid over rows of tomato, chilli, melon or cabbage against frost, fog and thrips. Widths 5.25, 7, 8 and 10.5 ft; 625 m rolls.</p>
+      </div>
+      <div class="card">
+        <span class="tag" data-en="Nursery" data-mr="रोपवाटिका">Nursery</span>
+        <h3 data-en="Nursery bags &amp; plant covers" data-mr="रोपवाटिका बॅग व रोप कव्हर">Nursery bags &amp; plant covers</h3>
+        <p data-en="Non-woven bags for raising seedlings, and covers that protect young plants through their first weeks in the field." data-mr="रोपे तयार करण्यासाठी नॉन-वोव्हन बॅग आणि शेतातील पहिल्या आठवड्यांत लहान रोपांचे संरक्षण करणारी कव्हर्स.">Non-woven bags for raising seedlings, and covers that protect young plants through their first weeks in the field.</p>
+      </div>
+    </div>
+    <p class="note" data-en="Rates shown were current at the time this proposal was prepared. Confirm price and stock before ordering." data-mr="हा प्रस्ताव तयार करतेवेळीचे दर दर्शवले आहेत. ऑर्डर करण्यापूर्वी दर व उपलब्धता निश्चित करा.">Rates shown were current at the time this proposal was prepared. Confirm price and stock before ordering.</p>
+  </div>
+</section>
+
+<section id="crops" style="background:#ece7da">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Crop guide" data-mr="पीक मार्गदर्शन">Crop guide</p>
+    <h2 data-en="Which cover for which crop" data-mr="कोणत्या पिकासाठी कोणते कव्हर">Which cover for which crop</h2>
+    <p class="lede" data-en="Tell us the crop and the stage, and we will tell you the size. Covers are supplied for:" data-mr="पीक व अवस्था सांगा, आम्ही आकार सांगतो. खालील पिकांसाठी कव्हर उपलब्ध:">Tell us the crop and the stage, and we will tell you the size. Covers are supplied for:</p>
+    <div class="chips">
+      <span class="chip" data-en="Banana" data-mr="केळी">Banana</span><span class="chip" data-en="Papaya" data-mr="पपई">Papaya</span><span class="chip" data-en="Pomegranate" data-mr="डाळिंब">Pomegranate</span><span class="chip" data-en="Mango" data-mr="आंबा">Mango</span><span class="chip" data-en="Guava" data-mr="पेरू">Guava</span><span class="chip" data-en="Grapes" data-mr="द्राक्ष">Grapes</span><span class="chip" data-en="Watermelon" data-mr="कलिंगड">Watermelon</span><span class="chip" data-en="Muskmelon" data-mr="खरबूज">Muskmelon</span><span class="chip" data-en="Custard apple" data-mr="सीताफळ">Custard apple</span><span class="chip" data-en="Dragon fruit" data-mr="ड्रॅगन फ्रूट">Dragon fruit</span><span class="chip" data-en="Orange" data-mr="संत्रा">Orange</span><span class="chip" data-en="Vegetables" data-mr="भाजीपाला">Vegetables</span><span class="chip" data-en="Nursery seedlings" data-mr="रोपवाटिका रोपे">Nursery seedlings</span>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-en="Why Kavach" data-mr="कवच का">Why Kavach</p>
+      <h2 data-en="We make the fabric, not just the bag" data-mr="आम्ही केवळ बॅग नव्हे, कापडही तयार करतो">We make the fabric, not just the bag</h2>
+      <p class="lede" data-en="Green N Eco Solution has manufactured non-woven and polypropylene material in Jalgaon since 2010 — fabric rolls, cotton and non-woven bags, and the ultrasonic machinery that makes them. KAVACH covers come off that same line, so the GSM, the UV additive and the stitch are ours to control." data-mr="ग्रीन एन इको सोल्युशन २०१० पासून जळगावमध्ये नॉन-वोव्हन व पॉलिप्रॉपिलीन साहित्य तयार करते — फॅब्रिक रोल, कॉटन व नॉन-वोव्हन बॅग, आणि ती बनवणारी अल्ट्रासोनिक यंत्रे. कवच कव्हर्स त्याच लाइनवर तयार होतात, त्यामुळे जीएसएम, यूव्ही अ‍ॅडिटिव्ह आणि शिलाई आमच्या नियंत्रणात असते.">Green N Eco Solution has manufactured non-woven and polypropylene material in Jalgaon since 2010 — fabric rolls, cotton and non-woven bags, and the ultrasonic machinery that makes them. KAVACH covers come off that same line, so the GSM, the UV additive and the stitch are ours to control.</p>
+    </div>
+    <div class="grid" style="gap:1rem">
+      <div class="card"><h3 data-en="Own plant, own quality" data-mr="स्वतःचा प्रकल्प, स्वतःची गुणवत्ता">Own plant, own quality</h3><p data-en="E-4/4, Additional MIDC, Jalgaon. Material, cutting and stitching under one roof." data-mr="ई-४/४, अतिरिक्त एमआयडीसी, जळगाव. साहित्य, कटिंग व शिलाई एकाच छताखाली.">E-4/4, Additional MIDC, Jalgaon. Material, cutting and stitching under one roof.</p></div>
+      <div class="card"><h3 data-en="Export-grade as standard" data-mr="निर्यात दर्जा मानक म्हणून">Export-grade as standard</h3><p data-en="The same specification we ship abroad is what a farmer in Jalgaon buys." data-mr="जे आम्ही परदेशात पाठवतो तेच जळगावातील शेतकरी विकत घेतो.">The same specification we ship abroad is what a farmer in Jalgaon buys.</p></div>
+      <div class="card"><h3 data-en="Advice in your language" data-mr="तुमच्या भाषेत मार्गदर्शन">Advice in your language</h3><p data-en="Sizing help in Marathi, Hindi and English, by phone or WhatsApp." data-mr="मराठी, हिंदी व इंग्रजीत आकाराबाबत मदत — फोन किंवा व्हॉट्सअ‍ॅपवर.">Sizing help in Marathi, Hindi and English, by phone or WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="export" style="padding-top:0">
+  <div class="wrap">
+    <div class="export">
+      <p class="eyebrow" style="color:var(--lime)" data-en="For distributors &amp; export buyers" data-mr="वितरक व निर्यात खरेदीदारांसाठी">For distributors &amp; export buyers</p>
+      <h2 data-en="Container loads and date palm covers" data-mr="कंटेनर लोड व खजूर कव्हर">Container loads and date palm covers</h2>
+      <p style="max-width:60ch;margin-top:.6rem" data-en="We supply dealers across Maharashtra and ship abroad. Date palm bunch covers are made to order for Oman and the UAE. Send destination, dimensions and quantity for a quotation." data-mr="आम्ही महाराष्ट्रभर वितरकांना पुरवठा करतो व परदेशात पाठवतो. खजूर घड कव्हर्स ओमान व यूएईसाठी ऑर्डरनुसार तयार केली जातात. कोटेशनसाठी गंतव्यस्थान, मापे व प्रमाण पाठवा.">We supply dealers across Maharashtra and ship abroad. Date palm bunch covers are made to order for Oman and the UAE. Send destination, dimensions and quantity for a quotation.</p>
+      <div class="flags">
+        <div><b data-en="Nepal" data-mr="नेपाळ">Nepal</b><span data-en="Regular shipments" data-mr="नियमित शिपमेंट">Regular shipments</span></div>
+        <div><b data-en="Oman" data-mr="ओमान">Oman</b><span data-en="Date palm covers" data-mr="खजूर कव्हर">Date palm covers</span></div>
+        <div><b data-en="Nigeria" data-mr="नायजेरिया">Nigeria</b><span data-en="Non-woven material" data-mr="नॉन-वोव्हन साहित्य">Non-woven material</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" style="background:var(--lime);color:var(--green)" href="#contact" data-en="Request a quotation" data-mr="कोटेशनसाठी विनंती">Request a quotation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow" data-en="Contact" data-mr="संपर्क">Contact</p>
+    <h2 data-en="Talk to us about your crop" data-mr="तुमच्या पिकाबद्दल आमच्याशी बोला">Talk to us about your crop</h2>
+    <div class="split" style="margin-top:2rem;align-items:start">
+      <div class="cbox">
+        <div class="person"><div><b>Dhiraj Ingle</b><span data-en="Sales — farmers &amp; dealers" data-mr="विक्री — शेतकरी व वितरक">Sales — farmers &amp; dealers</span></div><a href="tel:+919595246336">95952 46336</a></div>
+        <div class="person"><div><b>Sanjay Patil</b><span data-en="Sales — farmers &amp; dealers" data-mr="विक्री — शेतकरी व वितरक">Sales — farmers &amp; dealers</span></div><a href="tel:+918329781692">83297 81692</a></div>
+        <div class="person"><div><b data-en="Office" data-mr="कार्यालय">Office</b><span data-en="Mon–Sat, 9 am – 7 pm" data-mr="सोम–शनि, सकाळी ९ ते सायं ७">Mon–Sat, 9 am – 7 pm</span></div><a href="tel:+919420388371">94203 88371</a></div>
+        <div class="person"><div><b data-en="Email" data-mr="ईमेल">Email</b><span>info4gnes@gmail.com</span></div><a href="mailto:info4gnes@gmail.com" data-en="Write" data-mr="लिहा">Write</a></div>
+        <div class="person"><div><b data-en="Factory" data-mr="कारखाना">Factory</b><span data-en="E-4/4, Additional MIDC Area, Ajanta Road, Jalgaon 425003" data-mr="ई-४/४, अतिरिक्त एमआयडीसी, अजिंठा रोड, जळगाव ४२५००३">E-4/4, Additional MIDC Area, Ajanta Road, Jalgaon 425003</span></div><a href="https://maps.google.com/?q=Green+N+Eco+Solution+Additional+MIDC+Jalgaon" target="_blank" rel="noopener" data-en="Map" data-mr="नकाशा">Map</a></div>
+        <div style="margin-top:1.1rem"><a class="btn wa" style="width:100%;justify-content:center" href="https://wa.me/919420388371?text=Hello%20Green%20N%20Eco%2C%20I%20have%20an%20enquiry%20about%20KAVACH%20covers" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर संदेश पाठवा">Message us on WhatsApp</a></div>
+      </div>
+      <div class="cbox">
+        <form onsubmit="sent(event)">
+          <div class="f2">
+            <div><label data-en="Your name" data-mr="तुमचे नाव">Your name</label><input required></div>
+            <div><label data-en="Mobile" data-mr="मोबाइल">Mobile</label><input required type="tel" inputmode="numeric"></div>
+          </div>
+          <div class="f2">
+            <div><label data-en="Crop" data-mr="पीक">Crop</label>
+              <select><option data-en="Banana" data-mr="केळी">Banana</option><option data-en="Papaya" data-mr="पपई">Papaya</option><option data-en="Pomegranate" data-mr="डाळिंब">Pomegranate</option><option data-en="Vegetables" data-mr="भाजीपाला">Vegetables</option><option data-en="Nursery" data-mr="रोपवाटिका">Nursery</option><option data-en="Other" data-mr="इतर">Other</option></select>
+            </div>
+            <div><label data-en="I am a" data-mr="मी आहे">I am a</label>
+              <select><option data-en="Farmer" data-mr="शेतकरी">Farmer</option><option data-en="Dealer / distributor" data-mr="वितरक">Dealer / distributor</option><option data-en="Export buyer" data-mr="निर्यात खरेदीदार">Export buyer</option></select>
+            </div>
+          </div>
+          <div><label data-en="Area under crop / quantity needed" data-mr="पिकाखालील क्षेत्र / आवश्यक प्रमाण">Area under crop / quantity needed</label><input placeholder="e.g. 2 acres banana, 4000 covers"></div>
+          <div><label data-en="Anything else" data-mr="इतर काही">Anything else</label><textarea rows="3"></textarea></div>
+          <button class="btn" type="submit" data-en="Send enquiry" data-mr="चौकशी पाठवा">Send enquiry</button>
+          <div class="msg" id="ok" data-en="Thank you. In the live site this reaches your sales team and your CRM straight away." data-mr="धन्यवाद. प्रत्यक्ष वेबसाइटवर हे थेट तुमच्या विक्री टीमकडे व सीआरएममध्ये पोहोचेल.">Thank you. In the live site this reaches your sales team and your CRM straight away.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.7rem"><svg class="shield" viewBox="0 0 30 34" fill="none"><path d="M15 1 28 6v12c0 8-6 13-13 15C8 31 2 26 2 18V6L15 1Z" fill="#b8d94a"/><path d="M15 9c-3 3-5 6-5 9a5 5 0 0 0 10 0c0-3-2-6-5-9Z" fill="#14532d"/></svg><span>KAVACH</span></div>
+        <p data-en="Green N Eco Solution — non-woven crop protection, nursery bags and packaging, manufactured in Jalgaon since 2010." data-mr="ग्रीन एन इको सोल्युशन — नॉन-वोव्हन पीक संरक्षण, रोपवाटिका बॅग व पॅकेजिंग, २०१० पासून जळगावमध्ये उत्पादित.">Green N Eco Solution — non-woven crop protection, nursery bags and packaging, manufactured in Jalgaon since 2010.</p>
+      </div>
+      <div><h4 data-en="Products" data-mr="उत्पादने">Products</h4><ul>
+        <li><a href="#products" data-en="Banana bunch covers" data-mr="केळी घड कव्हर">Banana bunch covers</a></li>
+        <li><a href="#products" data-en="Papaya covers" data-mr="पपई कव्हर">Papaya covers</a></li>
+        <li><a href="#products" data-en="Fruit covers" data-mr="फळ कव्हर">Fruit covers</a></li>
+        <li><a href="#products" data-en="Crop cover rolls" data-mr="पीक कव्हर रोल">Crop cover rolls</a></li>
+        <li><a href="#products" data-en="Nursery bags" data-mr="रोपवाटिका बॅग">Nursery bags</a></li>
+      </ul></div>
+      <div><h4 data-en="Reach us" data-mr="आमच्यापर्यंत">Reach us</h4><ul>
+        <li><a href="tel:+919420388371">+91 94203 88371</a></li>
+        <li><a href="mailto:info4gnes@gmail.com">info4gnes@gmail.com</a></li>
+        <li><a href="https://wa.me/919420388371" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.facebook.com/greennecosolution/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <span data-en="© Green N Eco Solution, Jalgaon" data-mr="© ग्रीन एन इको सोल्युशन, जळगाव">© Green N Eco Solution, Jalgaon</span>
+      <span data-en="Design proposal — Dhanraj" data-mr="डिझाइन प्रस्ताव — धनराज">Design proposal — Dhanraj</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wafloat" href="https://wa.me/919420388371" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.44 1.32-1.99 1.37-.53.05-1.02.24-3.44-.72-2.9-1.14-4.73-4.1-4.87-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.29.29-.12.57.16.29.73 1.2 1.56 1.94 1.07.95 1.98 1.25 2.26 1.39.28.14.45.12.61-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.93.28.14.47.21.54.33.07.12.07.69-.18 1.37Z"/></svg>
+</a>
+
+<script>
+function setLang(l){
+  document.documentElement.lang = l==='mr' ? 'mr' : 'en';
+  document.body.classList.toggle('mr', l==='mr');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v = l==='mr' ? el.getAttribute('data-mr') : el.getAttribute('data-en');
+    if(v) el.textContent = v;
+  });
+  document.getElementById('bEN').setAttribute('aria-pressed', String(l==='en'));
+  document.getElementById('bMR').setAttribute('aria-pressed', String(l==='mr'));
+}
+function sent(e){ e.preventDefault(); document.getElementById('ok').style.display='block'; }
+</script>
+</body>
+</html>
