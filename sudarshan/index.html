@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sudarshan Solar Energy — Rooftop Solar, Solapur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0c1a2b; --ink-2:#51637a; --paper:#f7fafc; --card:#fff;
+  --deep:#0b2545; --deep-2:#13395f; --sun:#f59e0b; --sun-2:#d97706; --sky:#0284c7; --line:#d7e3ee;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --disp:'Sora',system-ui,sans-serif;
+  --dev:'Noto Sans Devanagari','Nirmala UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.62}
+body.mr{font-family:var(--dev),var(--sans)}
+body.mr h1,body.mr h2,body.mr h3{font-family:var(--dev),var(--disp)}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.14;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(1.75rem,3.5vw,2.6rem)}
+.eyebrow{font-family:var(--sans);font-size:.73rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-2)}
+body.mr .eyebrow{letter-spacing:.03em;text-transform:none}
+.lede{font-size:1.05rem;color:var(--ink-2);max-width:63ch}
+section{padding:clamp(3.2rem,6.5vw,5.2rem) 0}
+.demo{background:#0c1a2b;color:#fbbf24;font-size:.78rem;text-align:center;padding:.5rem 1rem;font-weight:600}
+
+header{position:sticky;top:0;z-index:50;background:rgba(247,250,252,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.3rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.logo b{font-family:var(--disp);font-size:1.12rem;color:var(--deep);display:block;line-height:1.15}
+.logo small{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sun-2);font-weight:700}
+body.mr .logo small{letter-spacing:.02em;text-transform:none}
+nav{margin-left:auto;display:flex;gap:1.2rem}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.88rem;font-weight:600}
+nav a:hover{color:var(--deep)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:.32rem .7rem;font:700 .76rem var(--sans);color:var(--ink-2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--deep);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--sun);color:#1c1308;padding:.75rem 1.3rem;border-radius:9px;text-decoration:none;font-weight:700;font-size:.91rem;border:0;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--sun-2);color:#fff;transform:translateY(-1px)}
+.btn.wa{background:#1f8a4c;color:#fff}.btn.wa:hover{background:#176b3a}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:#fff;color:var(--deep)}
+.btn.deep{background:var(--deep);color:#fff}.btn.deep:hover{background:var(--deep-2)}
+
+.hero{background:linear-gradient(150deg,#071a30 0%,#0b2545 50%,#124a77 100%);color:#dce9f5;position:relative;overflow:hidden}
+.sunring{position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.28),transparent 68%)}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2.8rem,6vw,4.6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.7rem);color:#fff;max-width:16ch}
+.hero .lede{color:#a9c4de;margin-top:1rem}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.4);color:#fcd34d;padding:.35rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:1rem}
+
+/* calculator */
+.calc{background:#fff;border-radius:16px;padding:1.6rem;color:var(--ink);box-shadow:0 24px 50px -30px rgba(0,0,0,.55)}
+.calc h3{font-size:1.14rem;margin-bottom:.2rem}
+.calc .sub{font-size:.82rem;color:var(--ink-2);margin-bottom:1.1rem}
+.field{margin-bottom:1rem}
+.field label{display:flex;justify-content:space-between;font-size:.82rem;font-weight:700;color:var(--ink-2);margin-bottom:.4rem}
+.field label b{color:var(--deep);font-size:.95rem}
+input[type=range]{width:100%;accent-color:var(--sun)}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.1rem}
+.o{background:#f1f6fb;border:1px solid var(--line);border-radius:10px;padding:.8rem}
+.o span{display:block;font-size:.73rem;color:var(--ink-2);font-weight:600}
+.o b{font-family:var(--disp);font-size:1.3rem;color:var(--deep)}
+.o.hi{background:#fef3c7;border-color:#fcd34d}
+.o.hi b{color:var(--sun-2)}
+.calcnote{font-size:.72rem;color:#7c8aa0;margin-top:.8rem;line-height:1.45}
+
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:2.4rem}
+.kpi{background:#fff;padding:1.15rem}
+.kpi b{display:block;font-family:var(--disp);font-size:1.6rem;color:var(--deep)}
+.kpi span{font-size:.77rem;color:var(--ink-2)}
+
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:1.4rem;transition:.18s}
+.card:hover{border-color:var(--sky);box-shadow:0 12px 28px -22px rgba(12,26,43,.5)}
+.card h3{font-size:1.14rem;margin-bottom:.3rem}
+.card p{font-size:.9rem;color:var(--ink-2)}
+.ic{width:40px;height:40px;border-radius:10px;background:#fef3c7;display:grid;place-items:center;font-size:1.15rem;margin-bottom:.8rem}
+
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2rem;counter-reset:s}
+.step{position:relative;padding-top:2.3rem}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:.9rem}
+.step h3{font-size:.98rem;margin-bottom:.25rem}
+.step p{font-size:.84rem;color:var(--ink-2)}
+
+.band{background:var(--deep);color:#b8cde1}
+.band h2{color:#fff}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2rem}
+.proj{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;overflow:hidden}
+.projimg{height:118px;background:linear-gradient(135deg,#1e5a8a,#0f3355);display:grid;place-items:center;color:#7fb3d9;font-size:.78rem;text-align:center;padding:.6rem}
+.proj div.meta{padding:.9rem 1rem}
+.proj h3{color:#fff;font-size:1rem;margin-bottom:.2rem}
+.proj p{font-size:.83rem}
+
+#contact .cbox{background:#fff;border:1px solid var(--line);border-radius:13px;padding:1.5rem}
+.person{display:flex;justify-content:space-between;align-items:center;padding:.72rem 0;border-bottom:1px solid var(--line);gap:1rem}
+.person:last-of-type{border:0}
+.person b{display:block;font-size:.95rem}
+.person span{font-size:.78rem;color:var(--ink-2)}
+.person a{color:var(--sky);font-weight:700;text-decoration:none;white-space:nowrap;font-size:.92rem}
+form{display:grid;gap:.8rem}
+label.fl{font-size:.8rem;font-weight:700;color:var(--ink-2);display:block;margin-bottom:.25rem}
+input[type=text],input[type=tel],select,textarea{width:100%;padding:.68rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:.91rem;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);outline-offset:1px;border-color:transparent}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.msg{display:none;background:#fef3c7;border:1px solid var(--sun);color:#7c4a03;border-radius:8px;padding:.7rem;font-size:.87rem;margin-top:.5rem}
+
+footer{background:#061423;color:#7f94ab;padding:2.4rem 0;font-size:.85rem}
+footer a{color:#c3d6e8;text-decoration:none}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem}
+body.mr footer h4{letter-spacing:0;text-transform:none}
+footer ul{list-style:none;display:grid;gap:.36rem}
+.fbot{border-top:1px solid #152a3f;padding-top:1.2rem;font-size:.77rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:60;background:#1f8a4c;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.26);text-decoration:none}
+@media(max-width:900px){.hero-grid,.g3,.g2,.projects,.fgrid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}nav{display:none}.f2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo" data-en="Design proposal prepared by Dhanraj — not a live website" data-mr="धनराज यांनी तयार केलेला डिझाइन प्रस्ताव — ही प्रत्यक्ष वेबसाइट नाही">Design proposal prepared by Dhanraj — not a live website</div>
+
+<header><div class="wrap bar">
+  <a class="logo" href="#top">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="7.5" fill="#f59e0b"/><g stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"><path d="M17 2v4M17 28v4M2 17h4M28 17h4M6.4 6.4l2.8 2.8M24.8 24.8l2.8 2.8M27.6 6.4l-2.8 2.8M9.2 24.8l-2.8 2.8"/></g></svg>
+    <span><b data-en="Sudarshan Solar Energy" data-mr="सुदर्शन सोलर एनर्जी">Sudarshan Solar Energy</b><small data-en="Solar rooftop systems · Solapur" data-mr="सोलर रूफटॉप सिस्टीम · सोलापूर">Solar rooftop systems · Solapur</small></span>
+  </a>
+  <nav>
+    <a href="#calc" data-en="Subsidy calculator" data-mr="अनुदान कॅल्क्युलेटर">Subsidy calculator</a>
+    <a href="#services" data-en="Services" data-mr="सेवा">Services</a>
+    <a href="#process" data-en="Process" data-mr="प्रक्रिया">Process</a>
+    <a href="#work" data-en="Our work" data-mr="आमचे काम">Our work</a>
+    <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="bEN" aria-pressed="true" onclick="setLang('en')">EN</button>
+    <button id="bMR" aria-pressed="false" onclick="setLang('mr')">मराठी</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="sunring"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge" data-en="★ 5.0 on Google · 4.9 on Justdial" data-mr="★ गूगलवर ५.० · जस्टडायलवर ४.९">★ 5.0 on Google · 4.9 on Justdial</span>
+        <h1 data-en="Solapur gets 300 sunny days. Your roof should be earning from them." data-mr="सोलापूरला वर्षात ३०० दिवस ऊन मिळते. तुमचे छतही त्यातून कमावले पाहिजे.">Solapur gets 300 sunny days. Your roof should be earning from them.</h1>
+        <p class="lede" data-en="Rooftop solar for homes, shops and small industry across Solapur district — installed, commissioned and handed over with the PM Surya Ghar subsidy paperwork done for you." data-mr="सोलापूर जिल्ह्यातील घरे, दुकाने व लघुउद्योगांसाठी रूफटॉप सोलर — बसवणे, कार्यान्वित करणे आणि पीएम सूर्य घर अनुदानाची कागदपत्रे आम्हीच पूर्ण करून देतो.">Rooftop solar for homes, shops and small industry across Solapur district — installed, commissioned and handed over with the PM Surya Ghar subsidy paperwork done for you.</p>
+        <div class="cta-row">
+          <a class="btn" href="#calc" data-en="Check your subsidy" data-mr="तुमचे अनुदान तपासा">Check your subsidy</a>
+          <a class="btn wa" href="https://wa.me/918329147632?text=Hello%20Sudarshan%20Solar%2C%20I%20want%20a%20rooftop%20solar%20quote" target="_blank" rel="noopener" data-en="Get a quote on WhatsApp" data-mr="व्हॉट्सअ‍ॅपवर कोटेशन">Get a quote on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="calc" id="calc">
+        <h3 data-en="What will it cost, and what comes back?" data-mr="खर्च किती आणि परतावा किती?">What will it cost, and what comes back?</h3>
+        <p class="sub" data-en="Move the sliders. Figures update instantly." data-mr="स्लायडर हलवा. आकडे लगेच बदलतात.">Move the sliders. Figures update instantly.</p>
+        <div class="field">
+          <label><span data-en="System size" data-mr="सिस्टीम आकार">System size</span><b id="kwOut">3 kW</b></label>
+          <input type="range" id="kw" min="1" max="10" step="1" value="3" oninput="calc()">
+        </div>
+        <div class="field">
+          <label><span data-en="Monthly electricity bill" data-mr="मासिक वीज बिल">Monthly electricity bill</span><b id="billOut">₹3,000</b></label>
+          <input type="range" id="bill" min="500" max="15000" step="250" value="3000" oninput="calc()">
+        </div>
+        <div class="out">
+          <div class="o hi"><span data-en="Central subsidy" data-mr="केंद्रीय अनुदान">Central subsidy</span><b id="sub">₹78,000</b></div>
+          <div class="o"><span data-en="Approx. cost after subsidy" data-mr="अनुदानानंतर अंदाजे खर्च">Approx. cost after subsidy</span><b id="net">₹1,02,000</b></div>
+          <div class="o"><span data-en="Units generated / month" data-mr="दरमहा युनिट निर्मिती">Units generated / month</span><b id="units">465</b></div>
+          <div class="o"><span data-en="Rough payback" data-mr="अंदाजे परतावा काळ">Rough payback</span><b id="pay">2.8 yrs</b></div>
+        </div>
+        <p class="calcnote" id="cnote" data-en="Indicative only. Central subsidy is ₹30,000 per kW for the first 2 kW plus ₹18,000 for the third kW, capped at ₹78,000 for systems of 3 kW and above. Installed cost assumed at ₹60,000 per kW; actual quotes vary. Generation assumed at 5.1 units per kW per day for Solapur. A site survey gives the real figure." data-mr="केवळ अंदाजित. केंद्रीय अनुदान पहिल्या २ किलोवॅटसाठी प्रति किलोवॅट ₹३०,०००, तिसऱ्या किलोवॅटसाठी ₹१८,००० — ३ किलोवॅट व त्याहून अधिकसाठी कमाल ₹७८,०००. बसवणुकीचा खर्च प्रति किलोवॅट ₹६०,००० गृहीत; प्रत्यक्ष कोटेशन वेगळे असू शकते. सोलापूरसाठी दररोज प्रति किलोवॅट ५.१ युनिट निर्मिती गृहीत. प्रत्यक्ष आकडा पाहणीनंतरच.">Indicative only. Central subsidy is ₹30,000 per kW for the first 2 kW plus ₹18,000 for the third kW, capped at ₹78,000 for systems of 3 kW and above. Installed cost assumed at ₹60,000 per kW; actual quotes vary. Generation assumed at 5.1 units per kW per day for Solapur. A site survey gives the real figure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section><div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><b>₹78,000</b><span data-en="Maximum central subsidy" data-mr="कमाल केंद्रीय अनुदान">Maximum central subsidy</span></div>
+    <div class="kpi"><b>5.0★</b><span data-en="Google rating" data-mr="गूगल रेटिंग">Google rating</span></div>
+    <div class="kpi"><b>25 yr</b><span data-en="Typical panel warranty" data-mr="सर्वसाधारण पॅनेल वॉरंटी">Typical panel warranty</span></div>
+    <div class="kpi"><b data-en="Solapur &amp; around" data-mr="सोलापूर व परिसर">Solapur &amp; around</b><span data-en="Barshi, Akluj, Pandharpur, Akkalkot" data-mr="बार्शी, अकलूज, पंढरपूर, अक्कलकोट">Barshi, Akluj, Pandharpur, Akkalkot</span></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <p class="eyebrow" data-en="Services" data-mr="सेवा">Services</p>
+  <h2 data-en="From survey to subsidy in your account" data-mr="पाहणीपासून खात्यात अनुदान जमा होईपर्यंत">From survey to subsidy in your account</h2>
+  <div class="grid g3" style="margin-top:2rem">
+    <div class="card"><div class="ic">🏠</div><h3 data-en="Residential rooftop" data-mr="घरगुती रूफटॉप">Residential rooftop</h3><p data-en="1 kW to 10 kW on-grid systems for houses and row houses. Net metering with MSEDCL so daytime surplus runs your meter backwards." data-mr="घरे व रो-हाउससाठी १ ते १० किलोवॅट ऑन-ग्रिड सिस्टीम. एमएसईडीसीएलसोबत नेट मीटरिंग, त्यामुळे दिवसाची अतिरिक्त वीज मीटर मागे फिरवते.">1 kW to 10 kW on-grid systems for houses and row houses. Net metering with MSEDCL so daytime surplus runs your meter backwards.</p></div>
+    <div class="card"><div class="ic">🏭</div><h3 data-en="Commercial &amp; industrial" data-mr="व्यावसायिक व औद्योगिक">Commercial &amp; industrial</h3><p data-en="Shops, godowns, mills and MIDC units where the day-time load matches generation and the payback is fastest." data-mr="दुकाने, गोदामे, गिरण्या व एमआयडीसी युनिट्स — जिथे दिवसाचा वापर निर्मितीशी जुळतो आणि परतावा सर्वात वेगवान असतो.">Shops, godowns, mills and MIDC units where the day-time load matches generation and the payback is fastest.</p></div>
+    <div class="card"><div class="ic">📄</div><h3 data-en="Subsidy paperwork" data-mr="अनुदान कागदपत्रे">Subsidy paperwork</h3><p data-en="National portal registration, DISCOM application, inspection and the follow-up until the subsidy reaches your bank account." data-mr="राष्ट्रीय पोर्टल नोंदणी, डिस्कॉम अर्ज, तपासणी आणि अनुदान तुमच्या बँक खात्यात जमा होईपर्यंत पाठपुरावा.">National portal registration, DISCOM application, inspection and the follow-up until the subsidy reaches your bank account.</p></div>
+    <div class="card"><div class="ic">🔧</div><h3 data-en="Installation &amp; commissioning" data-mr="बसवणूक व कार्यान्वयन">Installation &amp; commissioning</h3><p data-en="Structure, panels, inverter, earthing and lightning arrestor, built to take Solapur's heat and dust." data-mr="स्ट्रक्चर, पॅनेल, इन्व्हर्टर, अर्थिंग व लायटनिंग अरेस्टर — सोलापूरची उष्णता व धूळ सहन करण्यासाठी.">Structure, panels, inverter, earthing and lightning arrestor, built to take Solapur's heat and dust.</p></div>
+    <div class="card"><div class="ic">🧽</div><h3 data-en="Cleaning &amp; maintenance" data-mr="स्वच्छता व देखभाल">Cleaning &amp; maintenance</h3><p data-en="Dust costs you units. Scheduled panel cleaning and annual checks keep generation where it should be." data-mr="धुळीमुळे युनिट घटतात. ठरलेली पॅनेल स्वच्छता व वार्षिक तपासणी निर्मिती टिकवून ठेवते.">Dust costs you units. Scheduled panel cleaning and annual checks keep generation where it should be.</p></div>
+    <div class="card"><div class="ic">📱</div><h3 data-en="Mobile monitoring" data-mr="मोबाइल मॉनिटरिंग">Mobile monitoring</h3><p data-en="See today's units on your phone, so you know the system is working without climbing up to look." data-mr="आजची युनिट्स मोबाइलवर पहा — छतावर चढून तपासण्याची गरज नाही.">See today's units on your phone, so you know the system is working without climbing up to look.</p></div>
+  </div>
+</div></section>
+
+<section id="process" style="background:#eef4f9"><div class="wrap">
+  <p class="eyebrow" data-en="How it works" data-mr="प्रक्रिया">How it works</p>
+  <h2 data-en="Five steps, and we do four of them" data-mr="पाच पायऱ्या, त्यातील चार आम्ही करतो">Five steps, and we do four of them</h2>
+  <div class="steps">
+    <div class="step"><h3 data-en="Site survey" data-mr="जागेची पाहणी">Site survey</h3><p data-en="We measure the roof, check shadows and read your last bill." data-mr="छताची मोजणी, सावलीची तपासणी व तुमचे शेवटचे बिल पाहतो.">We measure the roof, check shadows and read your last bill.</p></div>
+    <div class="step"><h3 data-en="Written quote" data-mr="लेखी कोटेशन">Written quote</h3><p data-en="Size, brands, price, subsidy and your net cost — on paper." data-mr="आकार, ब्रँड, किंमत, अनुदान व तुमचा निव्वळ खर्च — कागदावर.">Size, brands, price, subsidy and your net cost — on paper.</p></div>
+    <div class="step"><h3 data-en="Portal &amp; DISCOM" data-mr="पोर्टल व डिस्कॉम">Portal &amp; DISCOM</h3><p data-en="We file the application and handle the back and forth." data-mr="अर्ज आम्ही भरतो व पाठपुरावा करतो.">We file the application and handle the back and forth.</p></div>
+    <div class="step"><h3 data-en="Installation" data-mr="बसवणूक">Installation</h3><p data-en="Usually two to three days on a residential roof." data-mr="घरगुती छतावर साधारण दोन ते तीन दिवस.">Usually two to three days on a residential roof.</p></div>
+    <div class="step"><h3 data-en="Meter &amp; subsidy" data-mr="मीटर व अनुदान">Meter &amp; subsidy</h3><p data-en="Net meter fitted, inspection cleared, subsidy credited to you." data-mr="नेट मीटर बसवले, तपासणी पूर्ण, अनुदान तुमच्या खात्यात.">Net meter fitted, inspection cleared, subsidy credited to you.</p></div>
+  </div>
+</div></section>
+
+<section id="work" class="band"><div class="wrap">
+  <p class="eyebrow" style="color:#fcd34d" data-en="Our work" data-mr="आमचे काम">Our work</p>
+  <h2 data-en="Installations you can go and look at" data-mr="प्रत्यक्ष जाऊन पाहता येतील अशी कामे">Installations you can go and look at</h2>
+  <p class="lede" style="color:#b8cde1" data-en="Every completed roof is photographed and listed here with its size and location. Ask us and we will put you in touch with the owner." data-mr="प्रत्येक पूर्ण झालेल्या छताचे छायाचित्र, आकार व ठिकाणासह इथे दिले जाते. विचारल्यास आम्ही तुम्हाला मालकाशी बोलून देतो.">Every completed roof is photographed and listed here with its size and location. Ask us and we will put you in touch with the owner.</p>
+  <div class="projects">
+    <div class="proj"><div class="projimg" data-en="Photograph of the installation goes here" data-mr="इथे बसवणुकीचे छायाचित्र येईल">Photograph of the installation goes here</div><div class="meta"><h3 data-en="Residential rooftop, Solapur" data-mr="घरगुती रूफटॉप, सोलापूर">Residential rooftop, Solapur</h3><p data-en="On-grid system with net metering" data-mr="नेट मीटरिंगसह ऑन-ग्रिड सिस्टीम">On-grid system with net metering</p></div></div>
+    <div class="proj"><div class="projimg" data-en="Photograph of the installation goes here" data-mr="इथे बसवणुकीचे छायाचित्र येईल">Photograph of the installation goes here</div><div class="meta"><h3 data-en="Rooftop installation, Nanded" data-mr="रूफटॉप बसवणूक, नांदेड">Rooftop installation, Nanded</h3><p data-en="Completed July 2026" data-mr="जुलै २०२६ मध्ये पूर्ण">Completed July 2026</p></div></div>
+    <div class="proj"><div class="projimg" data-en="Photograph of the installation goes here" data-mr="इथे बसवणुकीचे छायाचित्र येईल">Photograph of the installation goes here</div><div class="meta"><h3 data-en="Commercial roof, Solapur district" data-mr="व्यावसायिक छत, सोलापूर जिल्हा">Commercial roof, Solapur district</h3><p data-en="Day-load matched system" data-mr="दिवसाच्या वापराशी जुळवलेली सिस्टीम">Day-load matched system</p></div></div>
+  </div>
+  <p style="font-size:.8rem;color:#8fb0cc;margin-top:1.2rem" data-en="Placeholder cards. In the live site each one carries a real photo, the system size in kW and the month it was commissioned." data-mr="हे नमुना कार्ड आहेत. प्रत्यक्ष वेबसाइटवर प्रत्येकावर खरे छायाचित्र, किलोवॅटमधील आकार व कार्यान्वित झाल्याचा महिना असेल.">Placeholder cards. In the live site each one carries a real photo, the system size in kW and the month it was commissioned.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <p class="eyebrow" data-en="Contact" data-mr="संपर्क">Contact</p>
+  <h2 data-en="Book a free roof survey" data-mr="मोफत छत पाहणीसाठी नोंदणी करा">Book a free roof survey</h2>
+  <div class="grid g2" style="margin-top:2rem;align-items:start">
+    <div class="cbox">
+      <div class="person"><div><b>Shrishail Swami</b><span data-en="Managing Director" data-mr="व्यवस्थापकीय संचालक">Managing Director</span></div><a href="tel:+918329147632">83291 47632</a></div>
+      <div class="person"><div><b data-en="Second line" data-mr="दुसरा क्रमांक">Second line</b><span data-en="If the first is busy" data-mr="पहिला व्यस्त असल्यास">If the first is busy</span></div><a href="tel:+919881963061">98819 63061</a></div>
+      <div class="person"><div><b data-en="Email" data-mr="ईमेल">Email</b><span>sudarshansolar08@gmail.com</span></div><a href="mailto:sudarshansolar08@gmail.com" data-en="Write" data-mr="लिहा">Write</a></div>
+      <div class="person"><div><b data-en="Office" data-mr="कार्यालय">Office</b><span data-en="Shop No. 2, East Soniya Nagar, Gharkul Road, near Hira Moti Tower, Solapur" data-mr="दुकान क्र. २, पूर्व सोनिया नगर, घरकुल रोड, हिरा मोती टॉवरजवळ, सोलापूर">Shop No. 2, East Soniya Nagar, Gharkul Road, near Hira Moti Tower, Solapur</span></div><a href="https://maps.google.com/?q=Sudarshan+Solar+Energy+Soniya+Nagar+Solapur" target="_blank" rel="noopener" data-en="Map" data-mr="नकाशा">Map</a></div>
+      <div class="person"><div><b data-en="Hours" data-mr="वेळ">Hours</b><span data-en="Opens 9:30 am" data-mr="सकाळी ९:३० पासून">Opens 9:30 am</span></div><span style="font-size:.85rem;color:var(--ink-2)" data-en="Mon – Sat" data-mr="सोम – शनि">Mon – Sat</span></div>
+      <div style="margin-top:1rem"><a class="btn wa" style="width:100%;justify-content:center" href="https://wa.me/918329147632" target="_blank" rel="noopener" data-en="WhatsApp us" data-mr="व्हॉट्सअ‍ॅप करा">WhatsApp us</a></div>
+    </div>
+    <div class="cbox">
+      <form onsubmit="sent(event)">
+        <div class="f2">
+          <div><label class="fl" data-en="Your name" data-mr="तुमचे नाव">Your name</label><input type="text" required></div>
+          <div><label class="fl" data-en="Mobile" data-mr="मोबाइल">Mobile</label><input type="tel" required inputmode="numeric"></div>
+        </div>
+        <div class="f2">
+          <div><label class="fl" data-en="Property type" data-mr="मालमत्तेचा प्रकार">Property type</label><select><option data-en="Home" data-mr="घर">Home</option><option data-en="Shop" data-mr="दुकान">Shop</option><option data-en="Industry / godown" data-mr="उद्योग / गोदाम">Industry / godown</option><option data-en="Farm" data-mr="शेत">Farm</option></select></div>
+          <div><label class="fl" data-en="Monthly bill (₹)" data-mr="मासिक बिल (₹)">Monthly bill (₹)</label><input type="text" inputmode="numeric" placeholder="3000"></div>
+        </div>
+        <div><label class="fl" data-en="Area / village" data-mr="भाग / गाव">Area / village</label><input type="text" placeholder="Soniya Nagar, Solapur"></div>
+        <div><label class="fl" data-en="Anything we should know" data-mr="आम्हाला माहीत असावे असे काही">Anything we should know</label><textarea rows="3"></textarea></div>
+        <button class="btn deep" type="submit" data-en="Request a free survey" data-mr="मोफत पाहणीसाठी विनंती">Request a free survey</button>
+        <div class="msg" id="ok" data-en="Thank you. In the live site this opens a job in your pipeline — survey, quote, portal application, installation, subsidy — so nothing stalls halfway." data-mr="धन्यवाद. प्रत्यक्ष वेबसाइटवर यातून तुमच्या पाइपलाइनमध्ये काम सुरू होते — पाहणी, कोटेशन, पोर्टल अर्ज, बसवणूक, अनुदान — त्यामुळे काहीही अर्धवट अडकत नाही.">Thank you. In the live site this opens a job in your pipeline — survey, quote, portal application, installation, subsidy — so nothing stalls halfway.</div>
+      </form>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <h4 style="font-family:var(--disp);font-size:1.05rem;letter-spacing:0;text-transform:none" data-en="Sudarshan Solar Energy" data-mr="सुदर्शन सोलर एनर्जी">Sudarshan Solar Energy</h4>
+      <p data-en="Rooftop solar systems for homes, shops and industry across Solapur district. Proprietor: Shrishail Swami." data-mr="सोलापूर जिल्ह्यातील घरे, दुकाने व उद्योगांसाठी रूफटॉप सोलर सिस्टीम. मालक: श्रीशैल स्वामी.">Rooftop solar systems for homes, shops and industry across Solapur district. Proprietor: Shrishail Swami.</p>
+    </div>
+    <div><h4 data-en="Services" data-mr="सेवा">Services</h4><ul>
+      <li><a href="#services" data-en="Residential rooftop" data-mr="घरगुती रूफटॉप">Residential rooftop</a></li>
+      <li><a href="#services" data-en="Commercial solar" data-mr="व्यावसायिक सोलर">Commercial solar</a></li>
+      <li><a href="#services" data-en="Subsidy paperwork" data-mr="अनुदान कागदपत्रे">Subsidy paperwork</a></li>
+      <li><a href="#services" data-en="Cleaning &amp; maintenance" data-mr="स्वच्छता व देखभाल">Cleaning &amp; maintenance</a></li>
+    </ul></div>
+    <div><h4 data-en="Reach us" data-mr="संपर्क">Reach us</h4><ul>
+      <li><a href="tel:+918329147632">+91 83291 47632</a></li>
+      <li><a href="tel:+919881963061">+91 98819 63061</a></li>
+      <li><a href="mailto:sudarshansolar08@gmail.com">sudarshansolar08@gmail.com</a></li>
+      <li><a href="https://wa.me/918329147632" target="_blank" rel="noopener">WhatsApp</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span data-en="© Sudarshan Solar Energy, Solapur" data-mr="© सुदर्शन सोलर एनर्जी, सोलापूर">© Sudarshan Solar Energy, Solapur</span>
+    <span data-en="Design proposal — Dhanraj" data-mr="डिझाइन प्रस्ताव — धनराज">Design proposal — Dhanraj</span>
+  </div>
+</div></footer>
+
+<a class="wafloat" href="https://wa.me/918329147632" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.44 1.32-1.99 1.37-.53.05-1.02.24-3.44-.72-2.9-1.14-4.73-4.1-4.87-4.29-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.17-.3.37-.42.5-.14.14-.29.29-.12.57.16.29.73 1.2 1.56 1.94 1.07.95 1.98 1.25 2.26 1.39.28.14.45.12.61-.07.17-.19.71-.83.9-1.11.19-.29.38-.24.64-.14.26.09 1.66.78 1.95.93.28.14.47.21.54.33.07.12.07.69-.18 1.37Z"/></svg>
+</a>
+
+<script>
+var RATE_PER_KW=60000, UNITS_PER_KW_DAY=5.1;
+function inr(n){return '₹'+Math.round(n).toLocaleString('en-IN');}
+function subsidyFor(kw){ if(kw<=0) return 0; if(kw<=2) return kw*30000; return Math.min(60000+(kw-2)*18000,78000); }
+function calc(){
+  var kw=+document.getElementById('kw').value, bill=+document.getElementById('bill').value;
+  var sub=subsidyFor(kw), gross=kw*RATE_PER_KW, net=Math.max(gross-sub,0);
+  var units=kw*UNITS_PER_KW_DAY*30;
+  var tariff=8, monthlySave=Math.min(units*tariff,bill);
+  var pay=monthlySave>0?(net/(monthlySave*12)):0;
+  document.getElementById('kwOut').textContent=kw+' kW';
+  document.getElementById('billOut').textContent=inr(bill);
+  document.getElementById('sub').textContent=inr(sub);
+  document.getElementById('net').textContent=inr(net);
+  document.getElementById('units').textContent=Math.round(units);
+  var mr=document.body.classList.contains('mr');
+  document.getElementById('pay').textContent=pay>0?pay.toFixed(1)+(mr?' वर्षे':' yrs'):'—';
+}
+function setLang(l){
+  document.documentElement.lang=l==='mr'?'mr':'en';
+  document.body.classList.toggle('mr',l==='mr');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v=l==='mr'?el.getAttribute('data-mr'):el.getAttribute('data-en');
+    if(v) el.textContent=v;
+  });
+  document.getElementById('bEN').setAttribute('aria-pressed',String(l==='en'));
+  document.getElementById('bMR').setAttribute('aria-pressed',String(l==='mr'));
+  calc();
+}
+function sent(e){e.preventDefault();document.getElementById('ok').style.display='block';}
+calc();
+</script>
+</body>
+</html>
